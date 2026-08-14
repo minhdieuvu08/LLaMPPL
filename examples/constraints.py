@@ -35,8 +35,9 @@ class ConstraintModel(llp.Model):
         # Condition on constraint
         self.condition(self.can_follow(self.s, token))
 
-        # Check if done
-        if token == llp.EOS:
+        # Check if done -- at EOS, or at the end of a sentence, since smaller
+        # models will happily ramble past the first sentence without an EOS.
+        if token == llp.EOS or str(token).rstrip()[-1:] in ['.', '!', '?']:
             self.finish()
             return
 
@@ -53,6 +54,9 @@ class ConstraintModel(llp.Model):
 
 # Create the model
 llp.LLaMAConfig.set_model_path(input("Path to GGML LLaMA model weights: "))
+# The KV cache is shared by all particles, so it fills up much faster than
+# any single generated sequence is long.
+llp.LLaMAConfig.set_n_ctx(2048)
 prompt = " The Fed says"
 model = ConstraintModel(prompt, can_follow)
 for i, p in enumerate(llp.smc_steer(model, 8, 3)):
