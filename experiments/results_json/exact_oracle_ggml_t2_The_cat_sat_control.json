@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "n_prefixes": 32000,
+    "n_sequences": 32000,
+    "kl_local_vs_exact": -1.0918894658955753e-16,
+    "kl_identity": -1.0918894658955753e-16,
+    "mean_S_under_q": -2.2387796079798943e-16,
+    "std_S_under_q": 4.2099831448967666e-16,
+    "leaked_mass": 0.0,
+    "reverse_kl": NaN,
+    "total_variation": NaN,
+    "log_Z": NaN,
+    "marginalized": true,
+    "checks": {
+      "sum_q_plus_leak": 0.9999999999999999,
+      "kl_nonneg": true
+    },
+    "problems": []
+  },
+  "args": {
+    "model_path": "/Users/minh/Projects/llamppl/models/tinyllama-1.1b-chat-q4_0.bin",
+    "prompt": "The cat sat",
+    "no_constraint": true,
+    "n_ctx": 4096,
+    "reset_every": 1024,
+    "progress_every": 8000,
+    "output_dir": "/private/tmp/claude-501/-Users-minh-Projects-llamppl/f4d82731-6ea4-43cc-bc9b-4c004d0f8ee2/scratchpad",
+    "tag": null
+  },
+  "log_Z1": 1.1102230246251565e-16,
+  "backend": "ggml q4_0 (real)",
+  "model_path": "/Users/minh/Projects/llamppl/models/tinyllama-1.1b-chat-q4_0.bin",
+  "wall_time_s": 299.8604321250459,
+  "n_vocab": 32000,
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "python": "3.13.13",
+  "numpy": "2.5.2"
+}

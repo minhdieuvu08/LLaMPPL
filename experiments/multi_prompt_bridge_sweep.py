@@ -25,8 +25,8 @@ rather than copying guarantees those fixes cannot drift out of sync.
 
 Outputs (all NEW files -- nothing from experiment #3 is touched)
 ---------------------------------------------------------------
-  multi_prompt_bridge_results.csv
-  multi_prompt_bridge_comparison.png
+  results_csv/multi_prompt_bridge_results.csv
+  figures/archive/multi_prompt_bridge_comparison.png
   @@BENCHMARK_JSON@@ marker lines
 
 Run
@@ -349,6 +349,7 @@ def build_chart(summary, lengths, path: Path, subtitle: str):
                  fontsize=15, color=INK, x=0.035, y=0.985, ha="left", fontweight="bold")
     fig.text(0.035, 0.918, subtitle, fontsize=9.5, color=MUTED, ha="left")
     fig.tight_layout(rect=(0.01, 0.06, 0.99, 0.90))
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, facecolor=fig.get_facecolor())
     plt.close(fig)
     return None
@@ -382,9 +383,9 @@ def main(argv=None) -> int:
     p.add_argument("--no-instruct", dest="instruct", action="store_false")
     p.add_argument("--text-chars", type=int, default=160)
     p.add_argument("--output-dir", default=str(HERE))
-    p.add_argument("--csv-name", default="multi_prompt_bridge_results.csv")
+    p.add_argument("--csv-name", default="results_csv/multi_prompt_bridge_results.csv")
     p.add_argument("--chart", action="store_true")
-    p.add_argument("--chart-name", default="multi_prompt_bridge_comparison.png")
+    p.add_argument("--chart-name", default="figures/archive/multi_prompt_bridge_comparison.png")
     p.add_argument("--smoke", action="store_true")
     args = p.parse_args(argv)
 

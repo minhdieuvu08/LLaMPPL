@@ -118,7 +118,7 @@ def main(argv=None) -> int:
     p.add_argument("--main-csv", default=str(HERE / "bridge_generation_results.csv"))
     p.add_argument("--ablation-csv", default=str(HERE / "bridge_twist_none_results.csv"))
     p.add_argument("--bridge-len", type=int, default=15)
-    p.add_argument("--out", default=str(HERE / "bridge_twist_ablation.png"))
+    p.add_argument("--out", default=str(HERE / "figures" / "archive" / "bridge_twist_ablation.png"))
     args = p.parse_args(argv)
 
     main_csv, abl_csv = Path(args.main_csv), Path(args.ablation_csv)
@@ -220,6 +220,7 @@ def main(argv=None) -> int:
 
     fig.tight_layout(rect=(0.01, 0.02, 0.99, 0.90))
     out = Path(args.out)
+    Path(out).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out, facecolor=fig.get_facecolor())
     plt.close(fig)
     print(f"\nCHART -> {out}")

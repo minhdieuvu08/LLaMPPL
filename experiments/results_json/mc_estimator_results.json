@@ -1,0 +1,81 @@
+{
+  "args": {
+    "model_path": "/Users/minh/Projects/llamppl/models/tinyllama-1.1b-chat-q4_0.bin",
+    "prompt": "Explain Instance Segmentation in Computer Vision to a 5-year-old:",
+    "lengths": [
+      10,
+      20,
+      30
+    ],
+    "particles": 64,
+    "replicates": 40,
+    "mc_runs": 19,
+    "ess_threshold": 0.5,
+    "n_ctx": 4096,
+    "seed": 0,
+    "eval_rate": 95.0,
+    "target_se": 0.1,
+    "sigma_step": 0.5,
+    "dry_run": false,
+    "measure_sigma": false,
+    "validate_t2": false,
+    "run": true,
+    "output_dir": "experiments"
+  },
+  "records": [
+    {
+      "prompt": "Explain Instance Segmentation in Computer Vision to a 5-year-old:",
+      "T": 10,
+      "n_S_samples": 1216,
+      "mean_S": -10.272638052689974,
+      "sd_S": 6.415098632948062,
+      "se_mean_S": 0.18396557009122713,
+      "sigma_step": 2.028632309474837,
+      "n_replicates": 40,
+      "log_mean_Z": -3.3671386095423106,
+      "mean_log_Z": -3.4069801283178265,
+      "sd_log_Z": 0.28754985383254916,
+      "jensen_gap": 0.039841518775515894,
+      "kl_primary": 6.905499443147663,
+      "kl_conservative": 6.865657924372147,
+      "converged": true,
+      "wall_s": 313.2895577909658
+    },
+    {
+      "prompt": "Explain Instance Segmentation in Computer Vision to a 5-year-old:",
+      "T": 20,
+      "n_S_samples": 1216,
+      "mean_S": -19.840312888436898,
+      "sd_S": 8.853000874385394,
+      "se_mean_S": 0.25387721156923126,
+      "sigma_step": 1.9795911759990816,
+      "n_replicates": 40,
+      "log_mean_Z": -5.638754495821635,
+      "mean_log_Z": -5.879427497393058,
+      "sd_log_Z": 0.6906490388004182,
+      "jensen_gap": 0.24067300157142313,
+      "kl_primary": 14.201558392615263,
+      "kl_conservative": 13.96088539104384,
+      "converged": true,
+      "wall_s": 698.9474860409973
+    },
+    {
+      "prompt": "Explain Instance Segmentation in Computer Vision to a 5-year-old:",
+      "T": 30,
+      "n_S_samples": 1216,
+      "mean_S": -26.984536892866476,
+      "sd_S": 10.605020881474278,
+      "se_mean_S": 0.3041198310295066,
+      "sigma_step": 1.9362030531989276,
+      "n_replicates": 40,
+      "log_mean_Z": -6.72630662836626,
+      "mean_log_Z": -7.525785294582699,
+      "sd_log_Z": 1.2266304168776663,
+      "jensen_gap": 0.799478666216439,
+      "kl_primary": 20.258230264500217,
+      "kl_conservative": 19.458751598283776,
+      "converged": false,
+      "wall_s": 1143.1325153330108
+    }
+  ]
+}

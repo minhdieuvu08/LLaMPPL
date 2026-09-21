@@ -47,9 +47,9 @@ Metrics
 
 Outputs
 -------
-  bridge_generation_results.csv       one row per (arm, sweep, length/particles, repeat)
+  results_csv/bridge_generation_results.csv  one row per (arm, sweep, length/particles, repeat)
   @@BENCHMARK_JSON@@ marker lines     for benchmark_llm_engines.py
-  bridge_generation.png               with --chart
+  figures/archive/bridge_generation.png      with --chart
 
 Run
 ---
@@ -572,6 +572,7 @@ def build_chart(by_length, by_particles, path: Path, subtitle: str):
         bbox_to_anchor=(0.5, 0.0), labelcolor=ink2,
     )
     fig.tight_layout(rect=(0.01, 0.07, 0.99, 0.90))
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, facecolor=fig.get_facecolor())
     plt.close(fig)
     return None
@@ -628,9 +629,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--text-chars", type=int, default=160)
     p.add_argument("--output-dir", default=str(Path(__file__).resolve().parent))
-    p.add_argument("--csv-name", default="bridge_generation_results.csv")
+    p.add_argument("--csv-name", default="results_csv/bridge_generation_results.csv")
     p.add_argument("--chart", action="store_true")
-    p.add_argument("--chart-name", default="bridge_generation.png")
+    p.add_argument("--chart-name", default="figures/archive/bridge_generation.png")
     p.add_argument("--smoke", action="store_true",
                    help="Tiny configuration for a fast sanity check.")
     return p

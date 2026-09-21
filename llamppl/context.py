@@ -41,6 +41,13 @@ class LLaMAConfig:
     # Size of the KV cache, shared by all particles: it bounds the total number
     # of tokens ever evaluated, not the length of any one sequence.
     n_ctx = 512
+    # FP16 KV cache. llama_context_default_params() leaves f16_kv false, which
+    # makes the cache FP32: 2 * n_layer * n_embd * 4 bytes per token. For
+    # TinyLlama-1.1B (22 layers, n_embd 2048 -- the pre-GQA converter expanded
+    # the 4 KV heads out to 32) that is 352 KiB/token, i.e. 1.48 GB at
+    # n_ctx=4096. Halving it costs nothing measurable at these horizons, and it
+    # is charged once per llama context, so a long sweep pays it once per run.
+    f16_kv = True
 
     @classmethod
     def set_model_path(cls, path):
@@ -55,9 +62,23 @@ class LLaMAConfig:
         cls.n_ctx = n_ctx
 
     @classmethod
+    def set_f16_kv(cls, flag):
+        cls.f16_kv = bool(flag)
+
+    @classmethod
+    def kv_bytes_per_token(cls, n_layer=22, n_embd=2048):
+        """KV bytes one cached token costs under the current settings.
+
+        Defaults describe TinyLlama-1.1B as converted for this fork. Used by the
+        experiment scripts to report the memory envelope of a sweep.
+        """
+        return 2 * n_layer * n_embd * (2 if cls.f16_kv else 4)
+
+    @classmethod
     def context_params(cls):
         params = llama_cpp.llama_context_default_params()
         params.n_ctx = cls.n_ctx
+        params.f16_kv = cls.f16_kv
         return params
 
 class ActiveLLaMA:

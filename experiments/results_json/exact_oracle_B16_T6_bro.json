@@ -1,0 +1,127 @@
+{
+  "summary": {
+    "extinct": true,
+    "extinction_depth": 3,
+    "n_sequences": 0,
+    "leaked_mass": 0.9999999999999992,
+    "kl_local_vs_exact": NaN,
+    "level_stats": [
+      {
+        "depth": 1,
+        "parents": 1,
+        "children": 16,
+        "seconds": 0.013090958003886044
+      },
+      {
+        "depth": 2,
+        "parents": 16,
+        "children": 105,
+        "seconds": 0.01786733395420015
+      },
+      {
+        "depth": 3,
+        "parents": 105,
+        "children": 0,
+        "seconds": 0.042177541996352375
+      }
+    ],
+    "checks": {},
+    "problems": [
+      "extinct: no path reached the target depth"
+    ]
+  },
+  "ggml_validation": null,
+  "args": {
+    "model_dir": "/Users/minh/Projects/llamppl/models/TinyLlama-1.1B-Chat-v1.0",
+    "prompt": "A quick bro",
+    "branch": 16,
+    "depth": 6,
+    "precision": "q4_0_sim",
+    "device": "mps",
+    "chunk": 512,
+    "dry_run": false,
+    "validate_vocab": true,
+    "vocab_mismatch_tol": 0.001,
+    "vprime_mode": "plain",
+    "allow_inactive_constraint": false,
+    "no_constraint": false,
+    "dump_ggml_logits": null,
+    "validate_against_ggml": null,
+    "ggml_ref": "/private/tmp/claude-501/-Users-minh-Projects-llamppl/f4d82731-6ea4-43cc-bc9b-4c004d0f8ee2/scratchpad/ggml_ref.npz",
+    "ggml_kl_tol": 0.05,
+    "strict": true,
+    "tag": "B16_T6_bro",
+    "output_dir": "experiments"
+  },
+  "vprime": [
+    386,
+    290,
+    617,
+    6504,
+    305,
+    3955,
+    309,
+    2356,
+    2878,
+    1664,
+    3946,
+    21155,
+    397,
+    554,
+    4858,
+    496
+  ],
+  "vprime_strings": [
+    "th",
+    "om",
+    "cc",
+    "iling",
+    "ch",
+    "iler",
+    "il",
+    "iled",
+    "och",
+    "ader",
+    "ker",
+    "thy",
+    "od",
+    "ok",
+    "aden",
+    "ach"
+  ],
+  "wall_time_s": 0.07355954102240503,
+  "cost_estimate": {
+    "internal_nodes": 1118481,
+    "leaves_upper_bound": 16777216,
+    "token_forwards": 9991764,
+    "pflop": 21.9818808,
+    "hours_at_1_tflops": 6.106078,
+    "hours_at_5_tflops": 1.2212155999999998,
+    "hours_at_10_tflops": 0.6106077999999999
+  },
+  "level_stats": {
+    "levels": [
+      {
+        "depth": 1,
+        "parents": 1,
+        "children": 16,
+        "seconds": 0.013090958003886044
+      },
+      {
+        "depth": 2,
+        "parents": 16,
+        "children": 105,
+        "seconds": 0.01786733395420015
+      },
+      {
+        "depth": 3,
+        "parents": 105,
+        "children": 0,
+        "seconds": 0.042177541996352375
+      }
+    ]
+  },
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "python": "3.12.14",
+  "numpy": "2.5.3"
+}

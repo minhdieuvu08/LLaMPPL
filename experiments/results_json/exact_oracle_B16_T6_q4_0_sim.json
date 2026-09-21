@@ -1,0 +1,196 @@
+{
+  "summary": {
+    "n_sequences": 16777216,
+    "log_Z": -11.781026242031894,
+    "kl_local_vs_exact": 10.882065272195415,
+    "kl_identity": 10.882065272195407,
+    "reverse_kl": 6.197890746267339,
+    "total_variation": 0.9802175882458923,
+    "mean_S_under_q": -22.6630915142273,
+    "std_S_under_q": 4.469911528257538,
+    "leaked_mass": 0.0,
+    "checks": {
+      "sum_q_plus_leak": 0.9999999999999996,
+      "telescoping_max_abs_err": 0.0,
+      "kl_nonneg": true,
+      "kl_two_ways_agree": 8.881784197001252e-15
+    },
+    "problems": []
+  },
+  "ggml_validation": {
+    "n_prefixes": 8,
+    "mean_kl": 0.02214291341909921,
+    "max_kl": 0.03408126020501598,
+    "top1_agree_frac": 1.0,
+    "mean_top16_overlap": 14.75,
+    "tol": 0.05,
+    "ok": true,
+    "rows": [
+      {
+        "text": "The cat sat",
+        "kl_ggml_to_sim": 0.03408126020501598,
+        "max_abs_dlogp": 1.965615009281926,
+        "top1_agree": true,
+        "top16_overlap": 15
+      },
+      {
+        "text": "The cat sat on",
+        "kl_ggml_to_sim": 0.015777172747323293,
+        "max_abs_dlogp": 1.4622038253283556,
+        "top1_agree": true,
+        "top16_overlap": 15
+      },
+      {
+        "text": "The cat sat on the",
+        "kl_ggml_to_sim": 0.015324681075347915,
+        "max_abs_dlogp": 1.124372566469665,
+        "top1_agree": true,
+        "top16_overlap": 14
+      },
+      {
+        "text": "The cat sat on the mat",
+        "kl_ggml_to_sim": 0.028779360071914728,
+        "max_abs_dlogp": 1.2521684269479785,
+        "top1_agree": true,
+        "top16_overlap": 14
+      },
+      {
+        "text": "The cat sat and",
+        "kl_ggml_to_sim": 0.015143620178598442,
+        "max_abs_dlogp": 1.1497102766669265,
+        "top1_agree": true,
+        "top16_overlap": 16
+      },
+      {
+        "text": "The cat sat up",
+        "kl_ggml_to_sim": 0.015110250876498508,
+        "max_abs_dlogp": 1.2420152537779003,
+        "top1_agree": true,
+        "top16_overlap": 15
+      },
+      {
+        "text": "The cat sat down and",
+        "kl_ggml_to_sim": 0.025257415671857512,
+        "max_abs_dlogp": 1.0267549477476976,
+        "top1_agree": true,
+        "top16_overlap": 15
+      },
+      {
+        "text": "The cat sat by the door",
+        "kl_ggml_to_sim": 0.027669546526237307,
+        "max_abs_dlogp": 1.2926066185535916,
+        "top1_agree": true,
+        "top16_overlap": 14
+      }
+    ]
+  },
+  "args": {
+    "model_dir": "/Users/minh/Projects/llamppl/models/TinyLlama-1.1B-Chat-v1.0",
+    "prompt": "The cat sat",
+    "branch": 16,
+    "depth": 6,
+    "precision": "q4_0_sim",
+    "device": "mps",
+    "chunk": 512,
+    "dry_run": false,
+    "validate_vocab": true,
+    "vocab_mismatch_tol": 0.001,
+    "no_constraint": false,
+    "dump_ggml_logits": null,
+    "validate_against_ggml": "/private/tmp/claude-501/-Users-minh-Projects-llamppl/f4d82731-6ea4-43cc-bc9b-4c004d0f8ee2/scratchpad/ggml_ref.npz",
+    "ggml_ref": null,
+    "ggml_kl_tol": 0.05,
+    "strict": true,
+    "tag": "B16_T6_q4_0_sim",
+    "output_dir": "experiments"
+  },
+  "vprime": [
+    373,
+    701,
+    297,
+    472,
+    1623,
+    727,
+    491,
+    1603,
+    411,
+    29892,
+    4891,
+    1250,
+    380,
+    2446,
+    322,
+    282
+  ],
+  "vprime_strings": [
+    " on",
+    " up",
+    " in",
+    " at",
+    " down",
+    " there",
+    " by",
+    " still",
+    " with",
+    ",",
+    " cross",
+    " back",
+    " st",
+    " next",
+    " and",
+    " p"
+  ],
+  "wall_time_s": 720.9431137919892,
+  "cost_estimate": {
+    "internal_nodes": 1118481,
+    "leaves_upper_bound": 16777216,
+    "token_forwards": 9991764,
+    "pflop": 21.9818808,
+    "hours_at_1_tflops": 6.106078,
+    "hours_at_5_tflops": 1.2212155999999998,
+    "hours_at_10_tflops": 0.6106077999999999
+  },
+  "level_stats": {
+    "levels": [
+      {
+        "depth": 1,
+        "parents": 1,
+        "children": 16,
+        "seconds": 0.012870708014816046
+      },
+      {
+        "depth": 2,
+        "parents": 16,
+        "children": 256,
+        "seconds": 0.01781995897181332
+      },
+      {
+        "depth": 3,
+        "parents": 256,
+        "children": 4096,
+        "seconds": 0.08980083395726979
+      },
+      {
+        "depth": 4,
+        "parents": 4096,
+        "children": 65536,
+        "seconds": 1.7130972909508273
+      },
+      {
+        "depth": 5,
+        "parents": 65536,
+        "children": 1048576,
+        "seconds": 31.867776207975112
+      },
+      {
+        "depth": 6,
+        "parents": 1048576,
+        "children": 16777216,
+        "seconds": 684.1723734579282
+      }
+    ]
+  },
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "python": "3.12.14",
+  "numpy": "2.5.3"
+}
