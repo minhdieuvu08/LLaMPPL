@@ -1,0 +1,132 @@
+{
+  "summary": {
+    "n_sequences": 184841,
+    "log_Z": -19.5599159624549,
+    "kl_local_vs_exact": 2.707381818431422,
+    "kl_identity": 2.707381818431422,
+    "reverse_kl": 4.325062659919364,
+    "total_variation": 0.6265369164258476,
+    "mean_S_under_q": -22.267297780886324,
+    "std_S_under_q": 3.036407908919188,
+    "leaked_mass": 0.0,
+    "checks": {
+      "sum_q_plus_leak": 0.9999999999999998,
+      "telescoping_max_abs_err": 0.0,
+      "kl_nonneg": true,
+      "kl_two_ways_agree": 0.0
+    },
+    "problems": []
+  },
+  "ggml_validation": null,
+  "args": {
+    "model_dir": "/Users/minh/Projects/llamppl/models/TinyLlama-1.1B-Chat-v1.0",
+    "prompt": "My name is Ann",
+    "branch": 16,
+    "depth": 6,
+    "precision": "q4_0_sim",
+    "device": "mps",
+    "chunk": 512,
+    "dry_run": false,
+    "validate_vocab": true,
+    "vocab_mismatch_tol": 0.001,
+    "vprime_mode": "plain",
+    "allow_inactive_constraint": false,
+    "no_constraint": false,
+    "dump_ggml_logits": null,
+    "validate_against_ggml": null,
+    "ggml_ref": "/private/tmp/claude-501/-Users-minh-Projects-llamppl/f4d82731-6ea4-43cc-bc9b-4c004d0f8ee2/scratchpad/ggml_ref.npz",
+    "ggml_kl_tol": 0.05,
+    "strict": true,
+    "tag": "B16_T6_ann",
+    "output_dir": "experiments"
+  },
+  "vprime": [
+    1107,
+    29892,
+    29889,
+    322,
+    4106,
+    29899,
+    9932,
+    284,
+    5711,
+    331,
+    295,
+    3034,
+    801,
+    8715,
+    744,
+    23572
+  ],
+  "vprime_strings": [
+    "abel",
+    ",",
+    ".",
+    " and",
+    "ika",
+    "-",
+    " Marie",
+    "al",
+    "alis",
+    "em",
+    "el",
+    "mar",
+    "ah",
+    "amar",
+    "ale",
+    "Marie"
+  ],
+  "wall_time_s": 26.67491954099387,
+  "cost_estimate": {
+    "internal_nodes": 1118481,
+    "leaves_upper_bound": 16777216,
+    "token_forwards": 11110245,
+    "pflop": 24.442539000000004,
+    "hours_at_1_tflops": 6.789594166666668,
+    "hours_at_5_tflops": 1.3579188333333334,
+    "hours_at_10_tflops": 0.6789594166666667
+  },
+  "level_stats": {
+    "levels": [
+      {
+        "depth": 1,
+        "parents": 1,
+        "children": 16,
+        "seconds": 0.015458708046935499
+      },
+      {
+        "depth": 2,
+        "parents": 16,
+        "children": 154,
+        "seconds": 0.021378375007770956
+      },
+      {
+        "depth": 3,
+        "parents": 154,
+        "children": 993,
+        "seconds": 0.0710385829443112
+      },
+      {
+        "depth": 4,
+        "parents": 993,
+        "children": 5689,
+        "seconds": 0.6018705000169575
+      },
+      {
+        "depth": 5,
+        "parents": 5689,
+        "children": 32417,
+        "seconds": 4.365211874945089
+      },
+      {
+        "depth": 6,
+        "parents": 32417,
+        "children": 184841,
+        "seconds": 21.56983741710428
+      }
+    ]
+  },
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "python": "3.12.14",
+  "numpy": "2.5.3"
+}

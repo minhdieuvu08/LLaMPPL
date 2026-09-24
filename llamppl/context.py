@@ -38,6 +38,16 @@ class TokenTrie:
 
 class LLaMAConfig:
     model_path = None
+    # Size of the KV cache, shared by all particles: it bounds the total number
+    # of tokens ever evaluated, not the length of any one sequence.
+    n_ctx = 512
+    # FP16 KV cache. llama_context_default_params() leaves f16_kv false, which
+    # makes the cache FP32: 2 * n_layer * n_embd * 4 bytes per token. For
+    # TinyLlama-1.1B (22 layers, n_embd 2048 -- the pre-GQA converter expanded
+    # the 4 KV heads out to 32) that is 352 KiB/token, i.e. 1.48 GB at
+    # n_ctx=4096. Halving it costs nothing measurable at these horizons, and it
+    # is charged once per llama context, so a long sweep pays it once per run.
+    f16_kv = True
 
     @classmethod
     def set_model_path(cls, path):
@@ -45,9 +55,35 @@ class LLaMAConfig:
             raise ValueError("Model path must be a string.")
         cls.model_path = path.encode('utf-8')
 
+    @classmethod
+    def set_n_ctx(cls, n_ctx):
+        if not isinstance(n_ctx, int) or n_ctx <= 0:
+            raise ValueError("Context size must be a positive integer.")
+        cls.n_ctx = n_ctx
+
+    @classmethod
+    def set_f16_kv(cls, flag):
+        cls.f16_kv = bool(flag)
+
+    @classmethod
+    def kv_bytes_per_token(cls, n_layer=22, n_embd=2048):
+        """KV bytes one cached token costs under the current settings.
+
+        Defaults describe TinyLlama-1.1B as converted for this fork. Used by the
+        experiment scripts to report the memory envelope of a sweep.
+        """
+        return 2 * n_layer * n_embd * (2 if cls.f16_kv else 4)
+
+    @classmethod
+    def context_params(cls):
+        params = llama_cpp.llama_context_default_params()
+        params.n_ctx = cls.n_ctx
+        params.f16_kv = cls.f16_kv
+        return params
+
 class ActiveLLaMA:
     def __init__(self):
-        self.ctx = llama_cpp.llama_init_from_file(LLaMAConfig.model_path, llama_cpp.llama_context_default_params())
+        self.ctx = llama_cpp.llama_init_from_file(LLaMAConfig.model_path, LLaMAConfig.context_params())
         self.kv_index = -1 # Index of last token in KV cache
         self.vocab = [Token(token, llama_cpp.llama_token_to_str(self.ctx, token).decode('utf-8', errors='ignore')) 
                       for token in range(llama_cpp.llama_n_vocab(self.ctx))]
@@ -64,7 +100,7 @@ class ActiveLLaMA:
         # Free context
         llama_cpp.llama_free(self.ctx)
         # Reinitialize
-        self.ctx = llama_cpp.llama_init_from_file(LLaMAConfig.model_path, llama_cpp.llama_context_default_params())
+        self.ctx = llama_cpp.llama_init_from_file(LLaMAConfig.model_path, LLaMAConfig.context_params())
         self.kv_index = -1
         self.trie = TokenTrie(0)
         self.eval([BOS], [0], [0.0])
@@ -75,9 +111,10 @@ class ActiveLLaMA:
     def eval(self, tokens, indices, attention_mask):
         n_new = len(tokens)
 
-        # TODO: make this number configurable from within Python library
-        if self.kv_index + n_new >= 512:
-            assert False, "Cache has more than 512 tokens. Please configure with larger context and try again."
+        if self.kv_index + n_new >= LLaMAConfig.n_ctx:
+            raise RuntimeError(
+                f"KV cache is full ({LLaMAConfig.n_ctx} tokens). "
+                f"Raise it with LLaMAConfig.set_n_ctx(...) before creating a context.")
 
         tokens = (llama_cpp.llama_token * len(tokens))(*tokens)
         indices = (llama_cpp.c_int * len(tokens))(*indices)

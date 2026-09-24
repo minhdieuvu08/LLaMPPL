@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "n_prefixes": 22753,
+    "n_sequences": 22753,
+    "kl_local_vs_exact": 0.006226400668143242,
+    "kl_identity": 0.006226400668143242,
+    "mean_S_under_q": -0.03395002221252596,
+    "std_S_under_q": 0.1427323591424405,
+    "leaked_mass": 0.0,
+    "reverse_kl": NaN,
+    "total_variation": NaN,
+    "log_Z": NaN,
+    "marginalized": true,
+    "checks": {
+      "sum_q_plus_leak": 1.0,
+      "kl_nonneg": true
+    },
+    "problems": []
+  },
+  "args": {
+    "model_path": "/Users/minh/Projects/llamppl/models/tinyllama-1.1b-chat-q4_0.bin",
+    "prompt": "The extraordinar",
+    "no_constraint": false,
+    "n_ctx": 4096,
+    "reset_every": 1024,
+    "progress_every": 8000,
+    "output_dir": "/private/tmp/claude-501/-Users-minh-Projects-llamppl/f4d82731-6ea4-43cc-bc9b-4c004d0f8ee2/scratchpad",
+    "tag": null
+  },
+  "log_Z1": -0.0011248152452229612,
+  "backend": "ggml q4_0 (real)",
+  "model_path": "/Users/minh/Projects/llamppl/models/tinyllama-1.1b-chat-q4_0.bin",
+  "wall_time_s": 238.7873680839548,
+  "n_vocab": 32000,
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "python": "3.13.13",
+  "numpy": "2.5.2"
+}

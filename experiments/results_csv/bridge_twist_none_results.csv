@@ -1,0 +1,42 @@
+sweep,arm,bridge_len,particles,repeat,twist,exact_match_rate,exact_match_any,suffix_token_agreement,log10_rejection_attempts,mean_log_p_suffix,best_log_p_suffix,ess,ess_fraction,dead_ends,wall_time_s,bridge_text
+length,LocalFilter,15,8,0,none,0.0,0.0,0.60417,7.78603,-17.92799,-9.1008,8.0,1.0,0,1.48097," now it was adrift, instantly and irrevocably, simply was"
+length,Bridge,15,8,0,none,0.0,0.0,0.54167,4.05032,-9.32621,-9.1008,8.0,1.0,0,1.46927," it had to fall down. The storm finally took it down.
+ When"
+length,LocalFilter,15,8,1,none,0.0,0.0,0.52083,7.4232,-17.09255,-12.32984,8.0,1.0,0,1.48844, its days were finally done. Its once-pristine shingles
+length,Bridge,15,8,1,none,0.0,0.0,0.79167,5.42802,-12.49848,-12.32984,8.0,1.0,0,1.51199, it too had withstood the storm. Light and Logan and the storm
+length,LocalFilter,15,8,2,none,0.0,0.0,0.58333,6.81601,-15.69445,-9.87894,8.0,1.0,0,1.56319," the storm would take it now.
+
+Example 2:
+
+"
+length,Bridge,15,8,2,none,0.0,0.0,0.54167,4.29656,-9.8932,-9.87894,8.0,1.0,0,1.55422," it was not invincible anymore. Still, the sea was bitter and"
+length,LocalFilter,15,8,3,none,0.0,0.0,0.54167,9.64925,-22.21822,-14.25168,8.0,1.0,0,1.46401," the storm had finally toppled it, leaving behind nothing but a sm"
+length,Bridge,15,8,3,none,0.0,0.0,0.66667,6.18943,-14.25168,-14.25168,8.0,1.0,0,1.47177, the far off fury of the storm reduced it to rubble. My
+length,LocalFilter,15,8,4,none,0.0,0.0,0.5,8.79747,-20.25692,-6.9025,8.0,1.0,0,1.52424," it was not a star. The gulf was not open blue, and"
+length,Bridge,15,8,4,none,0.0,0.0,0.66667,2.99772,-6.9025,-6.9025,8.0,1.0,0,1.51784," it was not a star. The gulf was not open blue, and"
+length,LocalFilter,15,8,5,none,0.0,0.0,0.54167,6.84341,-15.75754,-8.8727,8.0,1.0,0,1.55871," an electric storm had completely destroyed it. The seagulls, who"
+length,Bridge,15,8,5,none,0.0,0.0,0.5,3.94889,-9.09266,-8.8727,8.0,1.0,0,1.72559, on that sweltering afternoon no water came to及m breeze
+length,LocalFilter,15,8,6,none,0.0,0.0,0.5,8.92311,-20.54622,-13.01096,8.0,1.0,0,1.57252," now it stood, grey and gray, further out on the beach than ever"
+length,Bridge,15,8,6,none,0.0,0.0,0.5,5.65059,-13.01096,-13.01096,8.0,1.0,0,1.53364," its days were numbered. The storm had finally taken its toll,"
+length,LocalFilter,15,8,7,none,0.0,0.0,0.64583,8.18718,-18.85169,-12.40769,8.0,1.0,0,1.56165, it was finally destroyed by the violent gales of the storm. It had
+length,Bridge,15,8,7,none,0.0,0.0,0.66667,5.38859,-12.40769,-12.40769,8.0,1.0,0,1.56116," inside its walls, the storm was a ghost. The clanging of"
+length,LocalFilter,15,8,8,none,0.0,0.0,0.47917,8.95767,-20.6258,-9.32413,8.0,1.0,0,1.99484," the storm was calling...
+
+Playback as:
+ (Background music"
+length,Bridge,15,8,8,none,0.0,0.0,0.83333,4.04942,-9.32413,-9.32413,8.0,1.0,0,1.87336," now its lights flickered and dully flickered.
+"
+length,LocalFilter,15,8,9,none,0.0,0.0,0.58333,5.41509,-12.46871,-5.67471,8.0,1.0,0,1.68477," in all that time, none of its walls had cracked. Today,"
+length,Bridge,15,8,9,none,0.0,0.0,0.5,2.46449,-5.67471,-5.67471,8.0,1.0,0,1.56854," in all that time, none of its walls had cracked. Today,"
+length,LocalFilter,15,8,10,none,0.0,0.0,0.60417,7.25906,-16.71461,-7.59526,8.0,1.0,0,1.48043," it no longer held its light. The winds had taken it, ra"
+length,Bridge,15,8,10,none,0.0,0.0,0.5,3.29858,-7.59526,-7.59526,8.0,1.0,0,1.46772," could hold no more.
+ the wind howled waveringly,"
+length,LocalFilter,15,8,11,none,0.0,0.0,0.47917,9.42566,-21.7034,-11.11193,8.0,1.0,0,1.50991, now it was nothing more than a battered old ruin. The water
+length,Bridge,15,8,11,none,0.0,0.0,0.66667,4.98742,-11.48395,-11.11193,8.0,1.0,0,1.54983, no one had lived in it since a chance encouter five years ago.
+length,LocalFilter,15,8,12,none,0.0,0.0,0.52083,7.30331,-16.8165,-13.45238,8.0,1.0,0,1.66704," its day was done. The storm finally took it."" - Keith Millard"
+length,Bridge,15,8,12,none,0.0,0.0,0.4375,5.89839,-13.58154,-13.45238,8.0,1.0,0,1.5157, its old mate was not one to be in the dark. His eyes felt
+length,LocalFilter,15,8,13,none,0.0,0.0,0.58333,7.49444,-17.25658,-11.98603,8.0,1.0,0,1.44416," its time had come to go. Its light still shone, but it"
+length,Bridge,15,8,13,none,0.0,0.0,0.72917,5.4128,-12.46343,-11.98603,8.0,1.0,0,1.42084," not long enough to escape the fury of the night.
+ Weather"
+length,LocalFilter,15,8,14,none,0.0,0.0,0.58333,9.31644,-21.45189,-12.74298,8.0,1.0,0,1.47408, the sea had finally done it in. Its bright beacon no longer gu
+length,Bridge,15,8,14,none,0.0,0.0,0.83333,5.7311,-13.19634,-12.74298,8.0,1.0,0,1.46561, all the movements of the blustery weather had blown it down.

@@ -35,6 +35,10 @@ class PromptIntersection(llp.Model):
 
 # Create the model
 llp.LLaMAConfig.set_model_path(input("Path to GGML LLaMA model weights: "))
+# The KV cache is shared by all particles, and this model keeps one context per
+# prompt, so it fills up fast.  Generation only stops at EOS, and how long that
+# takes varies a lot from run to run -- raise this if you hit the cache limit.
+llp.LLaMAConfig.set_n_ctx(8192)
 prompts = [" My favorite writer is probably", " My favorite physicist is probably"]
 model = PromptIntersection(prompts)
 # Run SMC

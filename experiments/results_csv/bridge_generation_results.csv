@@ -1,0 +1,350 @@
+sweep,arm,bridge_len,particles,repeat,twist,exact_match_rate,exact_match_any,suffix_token_agreement,log10_rejection_attempts,mean_log_p_suffix,best_log_p_suffix,ess,ess_fraction,dead_ends,wall_time_s,bridge_text
+length,LocalFilter,5,8,0,none,0.0,0.0,0.5,7.60038,-17.50051,-13.39429,8.0,1.0,0,1.30436, its spirit was fading
+length,Bridge,5,8,0,full,0.0,0.0,0.83333,1.69866,-3.91132,-3.91132,8.0,1.0,0,2.6901," when it was destroyed,"
+length,LocalFilter,5,8,1,none,0.0,0.0,0.5625,5.80769,-13.37269,-6.89117,8.0,1.0,0,1.13181, it held no more.
+length,Bridge,5,8,1,full,0.0,0.0,0.83333,1.83438,-4.22381,-4.22381,8.0,1.0,0,2.25681," not for another year,"
+length,LocalFilter,5,8,2,none,0.0,0.0,0.5,7.62624,-17.56007,-12.70452,8.0,1.0,0,0.9539," this time, it would"
+length,Bridge,5,8,2,full,0.0,0.0,0.66624,6.22171,-14.32601,-14.23399,7.02693,0.87837,0,1.84445, now the wind and waves
+length,LocalFilter,5,8,3,none,0.0,0.0,0.5625,6.62603,-15.257,-8.3421,8.0,1.0,0,0.99696, it had never wander
+length,Bridge,5,8,3,full,0.0,0.0,0.64319,7.61982,-17.54528,-16.86145,5.67998,0.71,0,1.77833, now it seemed like the
+length,LocalFilter,5,8,4,none,0.0,0.0,0.58333,6.7573,-15.55927,-12.76961,8.0,1.0,0,1.88453, the storm always came just
+length,Bridge,5,8,4,full,0.0,0.0,0.83333,4.34768,-10.0109,-10.0109,8.0,1.0,0,2.36104," its spirit, moved by"
+length,LocalFilter,5,8,5,none,0.0,0.0,0.58333,7.90781,-18.20841,-13.5033,8.0,1.0,0,0.98967, the storm had finally taken
+length,Bridge,5,8,5,full,0.0,0.0,0.50583,4.19796,-9.66615,-9.49269,4.08746,0.51093,0,2.38412," when the storm hit,"
+length,LocalFilter,5,8,6,none,0.0,0.0,0.60417,7.16232,-16.49185,-10.82419,8.0,1.0,0,1.36283, it was now ghost
+length,Bridge,5,8,6,full,0.0,0.0,0.5,3.52432,-8.11504,-8.11504,8.0,1.0,0,1.22227," now it was gone,"
+length,LocalFilter,5,8,7,none,0.0,0.0,0.5625,8.0945,-18.63828,-11.74243,8.0,1.0,0,0.83461, now it glowed
+length,Bridge,5,8,7,full,0.0,0.0,0.625,5.35453,-12.32927,-11.46642,8.0,1.0,0,2.04481, now it seemed ancient and
+length,LocalFilter,5,8,8,none,0.0,0.0,0.58333,8.39561,-19.33161,-11.55101,8.0,1.0,0,0.90716, not long enough to protect
+length,Bridge,5,8,8,full,0.0,0.0,0.8125,1.79979,-4.14418,-3.68054,8.0,1.0,0,2.6173," now ...
+        ..."
+length,LocalFilter,5,8,9,none,0.0,0.0,0.54167,6.98712,-16.08844,-7.04132,8.0,1.0,0,0.87447, it was doomed to
+length,Bridge,5,8,9,full,0.0,0.0,0.64583,6.51562,-15.00277,-13.61566,8.0,1.0,0,1.88319, now it faced inland
+length,LocalFilter,5,8,10,none,0.0,0.0,0.60417,7.73585,-17.81245,-6.14405,8.0,1.0,0,1.0359, now it was shutter
+length,Bridge,5,8,10,full,0.0,0.0,0.66667,2.57272,-5.9239,-5.9239,8.0,1.0,0,1.81053," now, and then,"
+length,LocalFilter,5,8,11,none,0.0,0.0,0.5625,7.92655,-18.25156,-10.49387,8.0,1.0,0,0.9218," now, it was more"
+length,Bridge,5,8,11,full,0.0,0.0,0.57234,7.29297,-16.79268,-16.34702,6.52451,0.81556,0,1.31593, though it held onto its
+length,LocalFilter,5,8,12,none,0.0,0.0,0.47917,8.79069,-20.24132,-16.08046,8.0,1.0,0,0.82109, the nights were growing
+length,Bridge,5,8,12,full,0.0,0.0,0.66667,4.9587,-11.41783,-11.41783,8.0,1.0,0,1.79563, now began to crack and
+length,LocalFilter,5,8,13,none,0.0,0.0,0.625,6.32886,-14.57274,-7.6767,8.0,1.0,0,0.94507, the storm somehow missed the
+length,Bridge,5,8,13,full,0.0,0.0,0.6655,6.08926,-14.02104,-13.27481,4.36534,0.54567,0,1.65623," now, a hundred more"
+length,LocalFilter,5,8,14,none,0.0,0.0,0.58333,7.93271,-18.26574,-12.18163,8.0,1.0,0,0.89701, now it was endanger
+length,Bridge,5,8,14,full,0.0,0.0,0.5,5.24299,-12.07242,-12.04263,5.08251,0.63531,0,1.67772," now, with lightning"
+length,LocalFilter,10,8,0,none,0.125,1.0,0.58333,6.23955,-14.3671,-2.69169,8.0,1.0,0,1.27964, now stood lonely and unyielding to
+length,Bridge,10,8,0,full,0.0,0.0,0.5625,7.19245,-16.56122,-15.84753,8.0,1.0,0,4.18634," now, that beat-up old structure with a"
+length,LocalFilter,10,8,1,none,0.0,0.0,0.5,6.13148,-14.11825,-8.62659,8.0,1.0,0,1.40464, the storm threw everything into a panic. The
+length,Bridge,10,8,1,full,0.0,0.0,0.8125,4.30327,-9.90864,-9.88535,8.0,1.0,0,5.37491," now, as it stood,
+company of guys"
+length,LocalFilter,10,8,2,none,0.0,0.0,0.58333,8.32289,-19.16416,-8.60773,8.0,1.0,0,1.27688, the storm had finally taken it. Watching in
+length,Bridge,10,8,2,full,0.0,0.0,0.5,6.83458,-15.73721,-15.41641,8.0,1.0,0,4.44187," now it was gone forever, and the storm that"
+length,LocalFilter,10,8,3,none,0.0,0.0,0.58333,7.24807,-16.68929,-9.81795,8.0,1.0,0,1.45673," it was almost time to go.
+The b"
+length,Bridge,10,8,3,full,0.0,0.0,0.5,5.91639,-13.623,-13.28556,8.0,1.0,0,6.14659," now it was gone.
+A memory, it"
+length,LocalFilter,10,8,4,none,0.0,0.0,0.54167,8.69982,-20.03208,-14.52695,8.0,1.0,0,1.29387," the storm continued to wrough with it, pulling"
+length,Bridge,10,8,4,full,0.0,0.0,0.64583,5.12959,-11.81133,-11.11575,8.0,1.0,0,4.00666," now it was standing proudly tall, holding onto"
+length,LocalFilter,10,8,5,none,0.0,0.0,0.5625,7.53914,-17.3595,-12.69041,8.0,1.0,0,1.32452, it looked like a Saturday-night toy.
+length,Bridge,10,8,5,full,0.0,0.0,0.66667,3.00651,-6.92275,-6.92275,8.0,1.0,0,3.84818," now for so called reasons, the winds of"
+length,LocalFilter,10,8,6,none,0.0,0.0,0.60417,6.69808,-15.42291,-5.96523,8.0,1.0,0,1.24977," the storm had finally taken it.
+
+3"
+length,Bridge,10,8,6,full,0.0,0.0,0.64583,6.05285,-13.93721,-13.48664,8.0,1.0,0,4.31111," now stood again, somehow, and as a new"
+length,LocalFilter,10,8,7,none,0.0,0.0,0.625,7.07696,-16.2953,-9.13588,8.0,1.0,0,1.17564, its tape had slipped off from the crash
+length,Bridge,10,8,7,full,0.0,0.0,0.83333,3.86357,-8.89621,-8.40476,8.0,1.0,0,3.30894," now all was silent. The end.\
+ "
+length,LocalFilter,10,8,8,none,0.0,0.0,0.5,7.68402,-17.69311,-8.17646,8.0,1.0,0,1.20867, it was fallen; the ocean crashed and cre
+length,Bridge,10,8,8,full,0.0,0.0,0.60864,6.84768,-15.76736,-14.5644,5.09057,0.63632,0,3.84012," after the storm passed through | now, it was"
+length,LocalFilter,10,8,9,none,0.0,0.0,0.5,8.4851,-19.53766,-13.85428,8.0,1.0,0,1.12812, it was never able to handle the storms.
+length,Bridge,10,8,9,full,0.0,0.0,0.83333,4.0249,-9.26769,-9.26769,8.0,1.0,0,4.16344," tar, water and age now threatened.
+ to"
+length,LocalFilter,10,8,10,none,0.0,0.0,0.58333,8.52509,-19.62975,-14.98403,8.0,1.0,0,1.23314," now, in the blustery howls of"
+length,Bridge,10,8,10,full,0.0,0.0,0.75,3.03196,-6.98135,-6.83028,8.0,1.0,0,3.18293," now it cried out to heaven for grace, for"
+length,LocalFilter,10,8,11,none,0.0,0.0,0.47917,7.63813,-17.58745,-10.95966,8.0,1.0,0,1.42616, it served no purpose in this modern world. The
+length,Bridge,10,8,11,full,0.0,0.0,0.5,4.28996,-9.87799,-9.75228,8.0,1.0,0,3.70668," the storm it had served was now gone.
+"
+length,LocalFilter,10,8,12,none,0.0,0.0,0.52083,6.50985,-14.98947,-9.17301,8.0,1.0,0,1.16551, now its arms swayed drunkenly
+length,Bridge,10,8,12,full,0.0,0.0,0.79167,4.15909,-9.57666,-8.92538,8.0,1.0,0,3.54853," it had never known what to quote""])
+ "
+length,LocalFilter,10,8,13,none,0.0,0.0,0.6875,6.82507,-15.7153,-12.01468,8.0,1.0,0,1.16669, all that was left now was an abandoned shell cl
+length,Bridge,10,8,13,full,0.0,0.0,0.49997,6.99628,-16.10952,-16.07802,6.95321,0.86915,0,3.2388," now, battered by wind and rain, it"
+length,LocalFilter,10,8,14,none,0.0,0.0,0.5,7.45471,-17.16511,-9.45481,8.0,1.0,0,1.23342," on that day, the storm suddenly appeared and carried"
+length,Bridge,10,8,14,full,0.0,0.0,0.5,2.98126,-6.8646,-6.8646,8.0,1.0,0,3.79374," now, empty and forgotten.
+Tonight"
+length,LocalFilter,15,8,0,none,0.0,0.0,0.60417,7.78603,-17.92799,-9.1008,8.0,1.0,0,1.49161," now it was adrift, instantly and irrevocably, simply was"
+length,Bridge,15,8,0,full,0.0,0.0,0.51103,7.557,-17.40064,-17.3377,6.6795,0.83494,0,5.52643," today it looked like nothing but junk.
+ Behind it, the"
+length,LocalFilter,15,8,1,none,0.0,0.0,0.52083,7.4232,-17.09255,-12.32984,8.0,1.0,0,1.60667, its days were finally done. Its once-pristine shingles
+length,Bridge,15,8,1,full,0.0,0.0,0.66816,2.02649,-4.66615,-4.14016,4.95888,0.61986,0,7.08842," today, with Lancer and Coleman, which was also fifty years,"
+length,LocalFilter,15,8,2,none,0.0,0.0,0.58333,6.81601,-15.69445,-9.87894,8.0,1.0,0,1.67505," the storm would take it now.
+
+Example 2:
+
+"
+length,Bridge,15,8,2,full,0.0,0.0,0.64583,3.13036,-7.20793,-6.7124,8.0,1.0,0,8.32493," still remained, with a pride that to hide that month, but this month"
+length,LocalFilter,15,8,3,none,0.0,0.0,0.54167,9.64925,-22.21822,-14.25168,8.0,1.0,0,1.55332," the storm had finally toppled it, leaving behind nothing but a sm"
+length,Bridge,15,8,3,full,0.0,0.0,0.5,2.2169,-5.1046,-5.1046,8.0,1.0,0,5.94589," now, even it weathered the storm and took time, because now,"
+length,LocalFilter,15,8,4,none,0.0,0.0,0.5,8.79747,-20.25692,-6.9025,8.0,1.0,0,1.47248," it was not a star. The gulf was not open blue, and"
+length,Bridge,15,8,4,full,0.0,0.0,0.66667,5.9025,-13.59101,-13.45333,8.0,1.0,0,6.03597," now, with a thin hand, each season,
+ the wind or man"
+length,LocalFilter,15,8,5,none,0.0,0.0,0.54167,6.84341,-15.75754,-8.8727,8.0,1.0,0,1.56698," an electric storm had completely destroyed it. The seagulls, who"
+length,Bridge,15,8,5,full,0.0,0.0,0.83333,1.80474,-4.15557,-4.15557,8.0,1.0,0,7.71582," now, with life taking… fare, it welled up, and..."
+length,LocalFilter,15,8,6,none,0.0,0.0,0.5,8.92311,-20.54622,-13.01096,8.0,1.0,0,1.58531," now it stood, grey and gray, further out on the beach than ever"
+length,Bridge,15,8,6,full,0.0,0.0,0.60417,5.69068,-13.10327,-12.6286,8.0,1.0,0,5.90186," now, as the sea took its toll, and nets of the"
+length,LocalFilter,15,8,7,none,0.0,0.0,0.64583,8.18718,-18.85169,-12.40769,8.0,1.0,0,1.64442, it was finally destroyed by the violent gales of the storm. It had
+length,Bridge,15,8,7,full,0.0,0.0,0.83333,2.25164,-5.18459,-5.18459,8.0,1.0,0,9.58162," inside it now, the wind was xxx and the flag was up and"
+length,LocalFilter,15,8,8,none,0.0,0.0,0.47917,8.95767,-20.6258,-9.32413,8.0,1.0,0,1.9538," the storm was calling...
+
+Playback as:
+ (Background music"
+length,Bridge,15,8,8,full,0.0,0.0,0.83333,3.0417,-7.00377,-6.90507,8.0,1.0,0,6.82022," now, abandoned and decaying, it waited for
+ only one thing:"
+length,LocalFilter,15,8,9,none,0.0,0.0,0.58333,5.41509,-12.46871,-5.67471,8.0,1.0,0,2.01098," in all that time, none of its walls had cracked. Today,"
+length,Bridge,15,8,9,full,0.0,0.0,0.66667,4.13781,-9.52766,-8.7204,8.0,1.0,0,8.72325," now, as the wind increased, it was sure to take flight.
+"
+length,LocalFilter,15,8,10,none,0.0,0.0,0.60417,7.25906,-16.71461,-7.59526,8.0,1.0,0,2.25873," it no longer held its light. The winds had taken it, ra"
+length,Bridge,15,8,10,full,0.0,0.0,0.66667,3.50517,-8.07095,-8.07095,8.0,1.0,0,6.18278," now it faced death.
+ It was time to leave, and slowly,"
+length,LocalFilter,15,8,11,none,0.0,0.0,0.47917,9.42566,-21.7034,-11.11193,8.0,1.0,0,1.61985, now it was nothing more than a battered old ruin. The water
+length,Bridge,15,8,11,full,0.0,0.0,0.83333,1.31368,-3.02486,-3.02486,8.0,1.0,0,5.70456," no one could say if it would last much longer, and that day,"
+length,LocalFilter,15,8,12,none,0.0,0.0,0.52083,7.30331,-16.8165,-13.45238,8.0,1.0,0,1.60161," its day was done. The storm finally took it."" - Keith Millard"
+length,Bridge,15,8,12,full,0.0,0.0,0.66667,3.38775,-7.80057,-7.80057,8.0,1.0,0,7.02562," now the saw his shipmen, and now only drifted, with"
+length,LocalFilter,15,8,13,none,0.0,0.0,0.58333,7.49444,-17.25658,-11.98603,8.0,1.0,0,1.5772," its time had come to go. Its light still shone, but it"
+length,Bridge,15,8,13,full,0.0,0.0,0.66667,2.0089,-4.62566,-4.62566,8.0,1.0,0,5.58133," now, one day without rain and despite cause, / It was done,"
+length,LocalFilter,15,8,14,none,0.0,0.0,0.58333,9.31644,-21.45189,-12.74298,8.0,1.0,0,1.65257, the sea had finally done it in. Its bright beacon no longer gu
+length,Bridge,15,8,14,full,0.0,0.0,0.5,6.74854,-15.5391,-15.5391,8.0,1.0,0,5.85965," now, as the storm gathered, it fluttered its arms and wept"
+length,LocalFilter,20,8,0,none,0.0,0.0,0.5625,8.05523,-18.54784,-8.15038,8.0,1.0,0,2.01068," the storm had taken it. The wind and rain battered another year, and even this one seemed"
+length,Bridge,20,8,0,full,0.0,0.0,0.75,3.45133,-7.94699,-7.73662,8.0,1.0,0,7.26747," eventually, it was time. The old gwew! Sure enough, As soon as I saw"
+length,LocalFilter,20,8,1,none,0.0,0.0,0.5,8.05162,-18.53955,-11.45489,8.0,1.0,0,1.80063," Holden was sure it was closing in on him. He was alone, with no electricity,"
+length,Bridge,20,8,1,full,0.0,0.0,0.66653,2.01101,-4.63052,-4.61632,6.03741,0.75468,0,5.71023," now its time was up.
+And as the wind gathered strength outside, inside, that night,"
+length,LocalFilter,20,8,2,none,0.0,0.0,0.58333,8.5088,-19.59223,-12.35334,8.0,1.0,0,1.78569," in a single nightmare hour, it crumbled and withered away.
+ Death had claimed"
+length,Bridge,20,8,2,full,0.0,0.0,0.66667,5.54271,-12.76257,-11.37538,8.0,1.0,0,9.93476," still, its light showed just how much work remained to be done.
+ In his darkest moments"
+length,LocalFilter,20,8,3,none,0.0,0.0,0.60417,6.33421,-14.58506,-5.236,8.0,1.0,0,2.25001," no matter how long the storm lasted, the lens of the lens would shatter."
+length,Bridge,20,8,3,full,0.0,0.0,0.83305,3.1247,-7.19488,-7.18474,4.01368,0.50171,0,9.3022," no longer.
+ As if it understood, it felt, and when it spoke it said:
+"
+length,LocalFilter,20,8,4,none,0.0,0.0,0.5,9.32152,-21.46359,-12.36783,8.0,1.0,0,1.93944," now it was nothing more than a ruin, a whitewashed tower at the end of a"
+length,Bridge,20,8,4,full,0.0,0.0,0.66667,3.40916,-7.84989,-7.84989,8.0,1.0,0,10.7076," now it seemed to be fighting back.
+ It's like the storm took it, 
+"
+length,LocalFilter,20,8,5,none,0.0,0.0,0.60417,7.44403,-17.14051,-6.33153,8.0,1.0,0,2.08249," it was finally gone. 
+April 11, 2020 
+"
+length,Bridge,20,8,5,full,1.0,1.0,1.0,1.90502,-4.38648,-4.38648,8.0,1.0,0,8.62856," now, overcast, with warning signs, and even it seemed like it, just ended. But"
+length,LocalFilter,20,8,6,none,0.0,0.0,0.54167,9.94061,-22.88911,-17.27113,8.0,1.0,0,1.97913," when it was first built, the warnings wouldn't work. They were too weak for the g"
+length,Bridge,20,8,6,full,0.0,0.0,0.83333,5.24699,-12.08164,-11.07792,8.0,1.0,0,8.72237," when tomorrow morning rolled around, the mist finally cleared and the winds brought
+ 
+ a"
+length,LocalFilter,20,8,7,none,0.0,0.0,0.60417,9.39703,-21.63746,-14.33794,8.0,1.0,0,1.95069," the storm finally took it.
+ The old lighthouse had stood for a hundred years but the"
+length,Bridge,20,8,7,full,0.0,0.0,0.66667,2.3097,-5.31829,-5.15511,4.50708,0.56339,0,8.25035," now,
+ As a square quartering beam struck earth,
+ I thought that maybe, perhaps,"
+length,LocalFilter,20,8,8,none,0.0,0.0,0.52083,7.70081,-17.73177,-10.63172,8.0,1.0,0,1.93052," its days seemed meaningless now. The eerie rain outside angrily beat on the roof,"
+length,Bridge,20,8,8,full,1.0,1.0,1.0,1.13526,-2.61403,-2.61403,8.0,1.0,0,7.67053," it still held its own — and so did the storm.
+ Remember, the end.
+ When"
+length,LocalFilter,20,8,9,none,0.0,0.0,0.45833,7.86982,-18.12092,-13.69908,8.0,1.0,0,1.97195," it still cast a shadow over the surrounding kelp, struggling to keep it afloat against the"
+length,Bridge,20,8,9,full,0.0,0.0,0.625,5.01148,-11.53936,-10.33151,8.0,1.0,0,9.36877," can better detect if in part @12, it takes course to come for which & its less"
+length,LocalFilter,20,8,10,none,0.0,0.0,0.58333,8.03803,-18.50824,-9.08357,8.0,1.0,0,1.78327," it was almost gone after the transformation. The winds seemed stronger and fiercer, as if the"
+length,Bridge,20,8,10,full,0.0,0.0,0.83333,3.23395,-7.44645,-6.86074,8.0,1.0,0,5.09861," now, because of a hurricane's strength and no anticipation, it was gone."
+length,LocalFilter,20,8,11,none,0.0,0.0,0.52083,7.96208,-18.33337,-3.92246,8.0,1.0,0,1.83066," it was nothing more than a shadow in the face of the storm. It was silent, like a"
+length,Bridge,20,8,11,full,0.0,0.0,0.66667,3.74288,-8.61829,-8.573,8.0,1.0,0,6.788," now, with no sign of life, it sank into darkness and rain. But, for now"
+length,LocalFilter,20,8,12,none,0.0,0.0,0.52083,8.56274,-19.71643,-15.54334,8.0,1.0,0,1.82867," eventually it too had passed away into the unknown. The sea rose up and carried it away, leaving"
+length,Bridge,20,8,12,full,0.0,0.0,0.66667,4.86453,-11.201,-11.201,8.0,1.0,0,7.15274," eventually, all signs of life were gone, and it was time for Dan to leave.
+ There"
+length,LocalFilter,20,8,13,none,0.0,0.0,0.45833,10.43649,-24.03091,-14.22094,8.0,1.0,0,2.01722," now it was needle in the back of life.
+ 
+ - Cold eye rests on"
+length,Bridge,20,8,13,full,0.0,0.0,0.72917,5.19971,-11.97278,-9.53206,8.0,1.0,0,6.9988," now, with no wind and no rain, it seemed like never.
+ with nothing else close by"
+length,LocalFilter,20,8,14,none,0.0,0.0,0.52083,6.76539,-15.57788,-7.11584,8.0,1.0,0,1.86675, it couldn't stand against the fury of the waves that beat against it. The mast
+length,Bridge,20,8,14,full,0.0,0.0,0.5,6.4853,-14.93295,-14.43462,8.0,1.0,0,6.89146," its days were numbered.
+It was time to strike, and then blocks of light would be"
+particles,LocalFilter,10,1,0,none,0.0,0.0,0.5,7.05916,-16.25431,-16.25431,1.0,1.0,0,0.13746, its foundation was starting to buckle. Some
+particles,Bridge,10,1,0,full,0.0,0.0,0.5,7.05544,-16.24576,-16.24576,1.0,1.0,0,0.58744, its foundation was starting to buckle. Some
+particles,LocalFilter,10,1,1,none,0.0,0.0,0.5,4.23817,-9.75875,-9.75875,1.0,1.0,0,0.14033," it was close on its last breath.
+only"
+particles,Bridge,10,1,1,full,0.0,0.0,0.66667,6.51988,-15.01258,-15.01258,1.0,1.0,0,0.56704, it was close with the storm brewing for days
+particles,LocalFilter,10,1,2,none,0.0,0.0,0.66667,4.07201,-9.37614,-9.37614,1.0,1.0,0,0.13964, now with only a weak glow to guide them
+particles,Bridge,10,1,2,full,0.0,0.0,0.66667,4.03583,-9.29284,-9.29284,1.0,1.0,0,0.58473, now with only a weak glow to guide them
+particles,LocalFilter,10,1,3,none,0.0,0.0,0.83333,3.81009,-8.77306,-8.77306,1.0,1.0,0,0.13954," children are constantly moving closer to it.
+ "
+particles,Bridge,10,1,3,full,0.0,0.0,0.83333,3.78924,-8.72504,-8.72504,1.0,1.0,0,0.58838," children are constantly moving closer to it.
+ "
+particles,LocalFilter,10,1,4,none,0.0,0.0,0.5,8.09009,-18.62812,-18.62812,1.0,1.0,0,0.13692, its days were numbered. The storm had broken
+particles,Bridge,10,1,4,full,0.0,0.0,0.5,8.10483,-18.66206,-18.66206,1.0,1.0,0,0.59108, its days were numbered. The storm had broken
+particles,LocalFilter,10,1,5,none,0.0,0.0,0.66667,7.76604,-17.88196,-17.88196,1.0,1.0,0,0.14034," one storm had taken it.
+ Jane was on"
+particles,Bridge,10,1,5,full,0.0,0.0,0.5,8.04666,-18.52812,-18.52812,1.0,1.0,0,0.60528," one storm had taken it.
+Now the old"
+particles,LocalFilter,10,1,6,none,0.0,0.0,0.5,7.09123,-16.32816,-16.32816,1.0,1.0,0,0.1381," on this night, the wind blasted past it"
+particles,Bridge,10,1,6,full,0.0,0.0,0.33333,8.27309,-19.04949,-19.04949,1.0,1.0,0,0.58049," on this night, the wind came crashing down"
+particles,LocalFilter,10,1,7,none,0.0,0.0,0.5,15.33419,-35.30828,-35.30828,1.0,1.0,0,0.14149, the storm had claimed it. The fog had desc
+particles,Bridge,10,1,7,full,0.0,0.0,0.5,9.87065,-22.728,-22.728,1.0,1.0,0,0.70036, the storm had claimed it. The tall slate
+particles,LocalFilter,10,1,8,none,0.0,0.0,0.5,8.57027,-19.73377,-19.73377,1.0,1.0,0,0.13775," the storm had come and gone, leaving a shadow"
+particles,Bridge,10,1,8,full,0.0,0.0,0.5,8.60071,-19.80387,-19.80387,1.0,1.0,0,0.59517," the storm had come and gone, leaving a shadow"
+particles,LocalFilter,10,1,9,none,0.0,0.0,0.33333,15.25588,-35.12797,-35.12797,1.0,1.0,0,0.14014," the storm had taken it.
+ The lighth"
+particles,Bridge,10,1,9,full,0.0,0.0,0.33333,15.27169,-35.16436,-35.16436,1.0,1.0,0,0.58817," the storm had taken it.
+ The lighth"
+particles,LocalFilter,10,1,10,none,0.0,0.0,0.66667,8.11345,-18.6819,-18.6819,1.0,1.0,0,0.14192, the constant and violent winds began to take its
+particles,Bridge,10,1,10,full,0.0,0.0,0.83333,5.56466,-12.8131,-12.8131,1.0,1.0,0,0.59627, the constant and violent winds took it down.
+particles,LocalFilter,10,1,11,none,0.0,0.0,0.66667,7.07945,-16.30103,-16.30103,1.0,1.0,0,0.14314, now it was rent by the gusting wind
+particles,Bridge,10,1,11,full,0.0,0.0,0.66667,7.12302,-16.40135,-16.40135,1.0,1.0,0,0.59268, now it was rent by the gusting wind
+particles,LocalFilter,10,1,12,none,0.0,0.0,0.66667,5.50809,-12.68285,-12.68285,1.0,1.0,0,0.14231, it was time to surrender to the wrath of
+particles,Bridge,10,1,12,full,0.0,0.0,0.66667,5.53078,-12.73509,-12.73509,1.0,1.0,0,0.68748, it was time to surrender to the wrath of
+particles,LocalFilter,10,1,13,none,0.0,0.0,0.5,6.69624,-15.41867,-15.41867,1.0,1.0,0,0.14072," it too was on its last legs.
+ The"
+particles,Bridge,10,1,13,full,0.0,0.0,0.5,6.72126,-15.47628,-15.47628,1.0,1.0,0,0.5928," it too was on its last legs.
+ The"
+particles,LocalFilter,10,1,14,none,0.0,0.0,0.66667,3.70304,-8.52658,-8.52658,1.0,1.0,0,0.14034," not for long. At first, it looked like"
+particles,Bridge,10,1,14,full,0.0,0.0,0.66667,10.42893,-24.01349,-24.01349,1.0,1.0,0,0.58848, not for long. All it took was one sc
+particles,LocalFilter,10,2,0,none,0.0,0.0,0.5,7.97626,-18.36601,-16.68236,2.0,1.0,0,0.27765," now only stood, lifeless. Only the flowers"
+particles,Bridge,10,2,0,full,0.0,0.0,0.50026,9.17472,-21.12558,-21.11559,1.00309,0.50155,0,1.16458, it could no longer protect the lovers from the
+particles,LocalFilter,10,2,1,none,0.0,0.0,0.58333,8.91527,-20.52816,-18.93557,2.0,1.0,0,0.28965, now it would finally be nothing. The whiten
+particles,Bridge,10,2,1,full,0.0,0.0,0.5,8.93036,-20.56291,-20.32124,1.76907,0.88453,0,1.31949, the storm that rose above New England was beyond anything
+particles,LocalFilter,10,2,2,none,0.5,1.0,0.75,4.55895,-10.49738,-4.36378,2.0,1.0,0,0.29813," doubts still hung in the air.
+And"
+particles,Bridge,10,2,2,full,0.0,0.0,0.62034,6.82862,-15.72348,-15.45813,1.67053,0.83527,0,1.23459," doubts still hung in the air.
+ Will"
+particles,LocalFilter,10,2,3,none,0.0,0.0,0.58333,8.07077,-18.58363,-14.49527,2.0,1.0,0,0.28356," now, through a raging storm, it seemed"
+particles,Bridge,10,2,3,full,0.0,0.0,0.5,6.28609,-14.47425,-14.37922,1.97782,0.98891,0,1.1423," now, through a raging storm, it seemed"
+particles,LocalFilter,10,2,4,none,0.0,0.0,0.83333,7.06527,-16.26838,-9.06628,2.0,1.0,0,0.28264, it was nobody's vow to outlast
+particles,Bridge,10,2,4,full,0.0,0.0,0.83333,5.11533,-11.77848,-11.7784,1.00001,0.50001,0,1.3058," it was nobody's ""perfect fit."""
+particles,LocalFilter,10,2,5,none,0.0,0.0,0.5,6.35202,-14.62606,-11.95476,2.0,1.0,0,0.28191, it wasn't to resist against the storm.
+particles,Bridge,10,2,5,full,0.0,0.0,0.83322,4.83131,-11.12449,-11.1226,1.00045,0.50023,0,1.1703, it wasn't to flee the storm.
+particles,LocalFilter,10,2,6,none,0.0,0.0,0.5,7.0213,-16.16713,-15.66765,2.0,1.0,0,0.28702, its inhabitants were always pushed to the brink of
+particles,Bridge,10,2,6,full,0.0,0.0,0.5,8.33217,-19.18554,-18.98035,1.19011,0.59506,0,1.20329, the storm finally took it to its watery tomb
+particles,LocalFilter,10,2,7,none,0.0,0.0,0.41667,9.98978,-23.00232,-22.078,2.0,1.0,0,0.28164, the storm finally took it. The wind became un
+particles,Bridge,10,2,7,full,0.0,0.0,0.33739,9.66535,-22.2553,-22.16541,1.04991,0.52495,0,1.47671, its time had finally come. The waves crashed
+particles,LocalFilter,10,2,8,none,0.0,0.0,0.5,9.58388,-22.06769,-20.54786,2.0,1.0,0,0.27088," it had never failed us.
+Two lighth"
+particles,Bridge,10,2,8,full,0.0,0.0,0.49855,6.89357,-15.87304,-15.8318,1.01757,0.50879,0,1.34977," it had never failed us.
+ Humid air"
+particles,LocalFilter,10,2,9,none,0.0,0.0,0.75,11.50078,-26.48152,-24.18985,2.0,1.0,0,0.26647, it no longer drew ships into the storm-t
+particles,Bridge,10,2,9,full,0.0,0.0,0.5,6.59231,-15.17936,-15.17934,1.0,0.5,0,1.30229, it no longer drew storms like this. The
+particles,LocalFilter,10,2,10,none,0.0,0.0,0.5,9.03307,-20.79942,-19.90887,2.0,1.0,0,0.2732, the storm had taken it. The remnants
+particles,Bridge,10,2,10,full,0.0,0.0,0.42745,9.46505,-21.79408,-21.68077,1.96705,0.98352,0,1.84117, it was time for it to disappear into the vast
+particles,LocalFilter,10,2,11,none,0.0,0.0,0.58333,6.51394,-14.9989,-14.43366,2.0,1.0,0,0.27506, it wasn't enough. The storm that had
+particles,Bridge,10,2,11,full,0.0,0.0,0.52839,5.69288,-13.10834,-12.83866,1.39394,0.69697,0,1.22411," the storm may have claimed it, for nobody knew"
+particles,LocalFilter,10,2,12,none,0.0,0.0,0.58333,7.86113,-18.10093,-15.69332,2.0,1.0,0,0.29471, now the wind pulled every hair out of its br
+particles,Bridge,10,2,12,full,0.0,0.0,0.61767,7.00574,-16.13132,-15.87375,1.7097,0.85485,0,1.20829, now the wind knocked it down. The sea
+particles,LocalFilter,10,2,13,none,0.0,0.0,0.66667,8.38055,-19.29692,-17.62,2.0,1.0,0,0.27089, even with all its defenses and technology abo
+particles,Bridge,10,2,13,full,0.0,0.0,0.50251,6.21779,-14.31699,-14.28028,1.01515,0.50757,0,1.15107, it had faced dissatisfaction with its lighting
+particles,LocalFilter,10,2,14,none,0.0,0.0,0.5,9.03678,-20.80795,-19.87317,2.0,1.0,0,0.27443, it was falling down. It was little more than
+particles,Bridge,10,2,14,full,0.0,0.0,0.83292,5.61768,-12.93519,-12.92681,1.00251,0.50125,0,1.15299, today it simply stood where it was meant to.
+particles,LocalFilter,10,4,0,none,0.0,0.0,0.45833,6.66033,-15.33598,-9.60804,4.0,1.0,0,0.62448, now it was shattered and leveled
+particles,Bridge,10,4,0,full,0.0,0.0,0.62974,6.49583,-14.9572,-14.717,2.98076,0.74519,0,1.7053, it appeared as though it rode on the front of
+particles,LocalFilter,10,4,1,none,0.0,0.0,0.625,5.39798,-12.42932,-7.50952,4.0,1.0,0,0.5365," the night it faced its fate, it felt like"
+particles,Bridge,10,4,1,full,0.0,0.0,0.83333,2.64095,-6.081,-6.081,4.0,1.0,0,2.08616," the storm had taken it.
+a end after"
+particles,LocalFilter,10,4,2,none,0.0,0.0,0.5,8.00861,-18.4405,-14.29572,4.0,1.0,0,0.50755, the hurricane had taken the final head.
+particles,Bridge,10,4,2,full,0.0,0.0,0.49802,7.47472,-17.21118,-17.17167,3.07136,0.76784,0,1.5461, the wind and rain of over thirty storms had
+particles,LocalFilter,10,4,3,none,0.0,0.0,0.54167,8.26515,-19.03122,-15.16174,4.0,1.0,0,0.5387," finally, it was knocked down by a fier"
+particles,Bridge,10,4,3,full,0.0,0.0,0.66667,1.95655,-4.50513,-4.50466,2.00019,0.50005,0,1.64899," finally, something within it broke, and now,"
+particles,LocalFilter,10,4,4,none,0.0,0.0,0.625,6.35773,-14.63922,-12.42336,4.0,1.0,0,0.63028, it was no longer a beacon of hope.
+particles,Bridge,10,4,4,full,0.0,0.0,0.48933,7.02807,-16.18274,-15.81153,3.079,0.76975,0,2.1446, now it was gone and the sky had taken all
+particles,LocalFilter,10,4,5,none,0.0,0.0,0.5,7.99639,-18.41238,-15.37362,4.0,1.0,0,0.58021, one storm had knocked it down utterly.
+particles,Bridge,10,4,5,full,0.0,0.0,0.66581,6.19297,-14.25985,-14.23841,3.03088,0.75772,0,2.08631," yesterday, as the storms drew closer, it"
+particles,LocalFilter,10,4,6,none,0.0,0.0,0.5,6.59043,-15.17502,-6.3755,4.0,1.0,0,0.56469, that night it was gone. No one knows exactly
+particles,Bridge,10,4,6,full,0.0,0.0,0.66667,4.29183,-9.8823,-9.8823,4.0,1.0,0,2.98916," that night the winds carried away, signaling"
+particles,LocalFilter,10,4,7,none,0.0,0.0,0.54167,6.48827,-14.93979,-10.45596,4.0,1.0,0,0.9315, today it was rocked and swayed by
+particles,Bridge,10,4,7,full,0.0,0.0,0.63065,7.38494,-17.00445,-16.68196,3.97559,0.9939,0,2.75438," today remained, alone. The storm had reached its"
+particles,LocalFilter,10,4,8,none,0.0,0.0,0.5,7.93442,-18.26968,-13.51363,4.0,1.0,0,0.72715," on this frightening day, the storm seemed to"
+particles,Bridge,10,4,8,full,0.0,0.0,0.75833,6.13747,-14.13205,-13.92574,2.89059,0.72265,0,2.85776," it stood no longer.
+ Afterward, I"
+particles,LocalFilter,10,4,9,none,0.0,0.0,0.45833,8.47374,-19.51151,-15.52034,4.0,1.0,0,0.816, it still sparked fear in the hearts of sail
+particles,Bridge,10,4,9,full,0.0,0.0,0.66667,5.23786,-12.06063,-12.06063,4.0,1.0,0,2.66367," now, barely standing, it was no use"
+particles,LocalFilter,10,4,10,none,0.0,0.0,0.45833,11.41302,-26.27946,-19.73637,4.0,1.0,0,0.73203," it held no more."" 
+<|"
+particles,Bridge,10,4,10,full,0.0,0.0,0.66667,5.1147,-11.77703,-11.77703,4.0,1.0,0,2.55375," it held no pride.
+ And yet, in"
+particles,LocalFilter,10,4,11,none,0.0,0.0,0.625,8.09196,-18.63242,-14.04533,4.0,1.0,0,0.69354, this storm was too much for it. It went
+particles,Bridge,10,4,11,full,0.0,0.0,0.83333,5.13994,-11.83515,-11.83515,4.0,1.0,0,2.32904," now it was ready to fall down.
+B"
+particles,LocalFilter,10,4,12,none,0.0,0.0,0.54167,7.66032,-17.63855,-14.29629,4.0,1.0,0,0.629, it had not sat well in that grey storm.
+particles,Bridge,10,4,12,full,0.0,0.0,0.5,6.99776,-16.11294,-15.95638,2.44012,0.61003,0,2.48926," now in its place, a storm had come."
+particles,LocalFilter,10,4,13,none,0.0,0.0,0.66667,6.71962,-15.4725,-8.76797,4.0,1.0,0,0.61669, it was hardly able to stand against this storm.
+particles,Bridge,10,4,13,full,0.0,0.0,0.83075,5.70357,-13.13297,-13.03963,2.03195,0.50799,0,2.38712, it was time to come down. A few weeks
+particles,LocalFilter,10,4,14,none,0.0,0.0,0.58333,6.43349,-14.81365,-9.29635,4.0,1.0,0,0.69869," now it was gone. Just darkness, whis"
+particles,Bridge,10,4,14,full,0.0,0.0,0.66667,5.67205,-13.06038,-13.06038,4.0,1.0,0,2.80127," slowly the storm had taken it. Even now,"
+particles,LocalFilter,10,8,0,none,0.125,1.0,0.58333,6.23955,-14.3671,-2.69169,8.0,1.0,0,1.34869, now stood lonely and unyielding to
+particles,Bridge,10,8,0,full,0.0,0.0,0.5625,7.19245,-16.56122,-15.84753,8.0,1.0,0,4.22597," now, that beat-up old structure with a"
+particles,LocalFilter,10,8,1,none,0.0,0.0,0.5,6.13148,-14.11825,-8.62659,8.0,1.0,0,1.40786, the storm threw everything into a panic. The
+particles,Bridge,10,8,1,full,0.0,0.0,0.8125,4.30327,-9.90864,-9.88535,8.0,1.0,0,4.66655," now, as it stood,
+company of guys"
+particles,LocalFilter,10,8,2,none,0.0,0.0,0.58333,8.32289,-19.16416,-8.60773,8.0,1.0,0,1.27975, the storm had finally taken it. Watching in
+particles,Bridge,10,8,2,full,0.0,0.0,0.5,6.83458,-15.73721,-15.41641,8.0,1.0,0,3.51672," now it was gone forever, and the storm that"
+particles,LocalFilter,10,8,3,none,0.0,0.0,0.58333,7.24807,-16.68929,-9.81795,8.0,1.0,0,1.31727," it was almost time to go.
+The b"
+particles,Bridge,10,8,3,full,0.0,0.0,0.5,5.91639,-13.623,-13.28556,8.0,1.0,0,4.87306," now it was gone.
+A memory, it"
+particles,LocalFilter,10,8,4,none,0.0,0.0,0.54167,8.69982,-20.03208,-14.52695,8.0,1.0,0,1.25235," the storm continued to wrough with it, pulling"
+particles,Bridge,10,8,4,full,0.0,0.0,0.64583,5.12959,-11.81133,-11.11575,8.0,1.0,0,4.15933," now it was standing proudly tall, holding onto"
+particles,LocalFilter,10,8,5,none,0.0,0.0,0.5625,7.53914,-17.3595,-12.69041,8.0,1.0,0,1.28589, it looked like a Saturday-night toy.
+particles,Bridge,10,8,5,full,0.0,0.0,0.66667,3.00651,-6.92275,-6.92275,8.0,1.0,0,4.50396," now for so called reasons, the winds of"
+particles,LocalFilter,10,8,6,none,0.0,0.0,0.60417,6.69808,-15.42291,-5.96523,8.0,1.0,0,1.26109," the storm had finally taken it.
+
+3"
+particles,Bridge,10,8,6,full,0.0,0.0,0.64583,6.05285,-13.93721,-13.48664,8.0,1.0,0,5.06666," now stood again, somehow, and as a new"
+particles,LocalFilter,10,8,7,none,0.0,0.0,0.625,7.07696,-16.2953,-9.13588,8.0,1.0,0,1.32576, its tape had slipped off from the crash
+particles,Bridge,10,8,7,full,0.0,0.0,0.83333,3.86357,-8.89621,-8.40476,8.0,1.0,0,3.6333," now all was silent. The end.\
+ "
+particles,LocalFilter,10,8,8,none,0.0,0.0,0.5,7.68402,-17.69311,-8.17646,8.0,1.0,0,1.25287, it was fallen; the ocean crashed and cre
+particles,Bridge,10,8,8,full,0.0,0.0,0.60864,6.84768,-15.76736,-14.5644,5.09057,0.63632,0,6.35644," after the storm passed through | now, it was"
+particles,LocalFilter,10,8,9,none,0.0,0.0,0.5,8.4851,-19.53766,-13.85428,8.0,1.0,0,1.87108, it was never able to handle the storms.
+particles,Bridge,10,8,9,full,0.0,0.0,0.83333,4.0249,-9.26769,-9.26769,8.0,1.0,0,5.8108," tar, water and age now threatened.
+ to"
+particles,LocalFilter,10,8,10,none,0.0,0.0,0.58333,8.52509,-19.62975,-14.98403,8.0,1.0,0,1.54776," now, in the blustery howls of"
+particles,Bridge,10,8,10,full,0.0,0.0,0.75,3.03196,-6.98135,-6.83028,8.0,1.0,0,3.58592," now it cried out to heaven for grace, for"
+particles,LocalFilter,10,8,11,none,0.0,0.0,0.47917,7.63813,-17.58745,-10.95966,8.0,1.0,0,1.26876, it served no purpose in this modern world. The
+particles,Bridge,10,8,11,full,0.0,0.0,0.5,4.28996,-9.87799,-9.75228,8.0,1.0,0,4.13117," the storm it had served was now gone.
+"
+particles,LocalFilter,10,8,12,none,0.0,0.0,0.52083,6.50985,-14.98947,-9.17301,8.0,1.0,0,1.33227, now its arms swayed drunkenly
+particles,Bridge,10,8,12,full,0.0,0.0,0.79167,4.15909,-9.57666,-8.92538,8.0,1.0,0,3.97316," it had never known what to quote""])
+ "
+particles,LocalFilter,10,8,13,none,0.0,0.0,0.6875,6.82507,-15.7153,-12.01468,8.0,1.0,0,1.33373, all that was left now was an abandoned shell cl
+particles,Bridge,10,8,13,full,0.0,0.0,0.49997,6.99628,-16.10952,-16.07802,6.95321,0.86915,0,3.88641," now, battered by wind and rain, it"
+particles,LocalFilter,10,8,14,none,0.0,0.0,0.5,7.45471,-17.16511,-9.45481,8.0,1.0,0,1.32814," on that day, the storm suddenly appeared and carried"
+particles,Bridge,10,8,14,full,0.0,0.0,0.5,2.98126,-6.8646,-6.8646,8.0,1.0,0,5.26151," now, empty and forgotten.
+Tonight"
+particles,LocalFilter,10,16,0,none,0.0,0.0,0.5625,6.73117,-15.49908,-9.33562,16.0,1.0,0,3.21237, this storm had brought its downfall.  The
+particles,Bridge,10,16,0,full,0.0,0.0,0.5,4.59181,-10.57303,-10.51251,16.0,1.0,0,8.29211," once it was gone…
+And now, with"
+particles,LocalFilter,10,16,1,none,0.0,0.0,0.58333,7.88771,-18.16213,-5.23973,16.0,1.0,0,2.56242,"
+ It was always in the eye of the storm"
+particles,Bridge,10,16,1,full,0.0,0.0,0.70833,5.65798,-13.02797,-12.69178,16.0,1.0,0,7.72134,"
+     Perhaps it was time that it's"
+particles,LocalFilter,10,16,2,none,0.0,0.0,0.53125,7.99504,-18.40925,-5.82315,16.0,1.0,0,2.83898," now it was gone.
+ 'tis the clouds"
+particles,Bridge,10,16,2,full,0.0,0.0,0.83333,5.56846,-12.82186,-12.12001,16.0,1.0,0,6.94005," finally, after four years, on the foggy"
+particles,LocalFilter,10,16,3,none,0.0,0.0,0.55208,7.42922,-17.10642,-6.78537,16.0,1.0,0,2.59803," the storm could win a final word, a few"
+particles,Bridge,10,16,3,full,0.0,0.0,0.82292,3.99126,-9.19022,-6.30952,16.0,1.0,0,7.87761," now, in its hands, now, someone tracks"
+particles,LocalFilter,10,16,4,none,0.0,0.0,0.61458,8.2612,-19.02212,-8.48493,16.0,1.0,0,2.64869," now it was gone, its tower lying in ru"
+particles,Bridge,10,16,4,full,0.0,0.0,0.83333,3.54691,-8.16705,-7.44423,16.0,1.0,0,7.42527, fighting with nature--or fighting out of love?
+particles,LocalFilter,10,16,5,none,0.0,0.0,0.625,7.54223,-17.36663,-9.06236,16.0,1.0,0,2.44905," was now long gone, its iron staircase"
+particles,Bridge,10,16,5,full,0.0,0.0,0.57292,6.59656,-15.18914,-13.90258,16.0,1.0,0,5.68966," finally, in September, Madeline Rose and her"
+particles,LocalFilter,10,16,6,none,0.0,0.0,0.55208,8.28341,-19.07326,-9.10615,16.0,1.0,0,2.40735, its days were up. The storm finally took it
+particles,Bridge,10,16,6,full,0.0,0.0,0.33333,7.0218,-16.1683,-12.94731,16.0,1.0,0,5.23942," eventually, the force of nature against it was what"
+particles,LocalFilter,10,16,7,none,0.0,0.0,0.5625,7.00075,-16.11982,-9.53789,16.0,1.0,0,2.39018, now it was wracked beyond repair. A
+particles,Bridge,10,16,7,full,0.0,0.0,0.6875,5.60324,-12.90194,-10.60888,16.0,1.0,0,6.95382," now, with Jimmy, it stood for... wait"
+particles,LocalFilter,10,16,8,none,0.0,0.0,0.60417,6.80795,-15.67588,-4.77767,16.0,1.0,0,2.28553, now it was shrouded in clouds of smoke
+particles,Bridge,10,16,8,full,0.0,0.0,0.53125,4.98466,-11.47761,-11.27844,16.0,1.0,0,8.08941," today, it stood alone, as if waiting for"
+particles,LocalFilter,10,16,9,none,0.0,0.0,0.53125,7.09908,-16.34623,-4.30095,16.0,1.0,0,2.40229," the blizzard had taken it.
+ I"
+particles,Bridge,10,16,9,full,0.0,0.0,0.45833,6.21687,-14.31488,-13.22275,16.0,1.0,0,7.07474," now with it gone, it seems like it might"
+particles,LocalFilter,10,16,10,none,0.0,0.0,0.59375,7.77101,-17.89341,-5.73063,16.0,1.0,0,2.36958," now it was ablaze, the flames"
+particles,Bridge,10,16,10,full,0.0,0.0,0.70833,2.76151,-6.3586,-6.04239,16.0,1.0,0,7.03384," now, a thousand, and still standing, but"
+particles,LocalFilter,10,16,11,none,0.0,0.0,0.59375,7.5135,-17.30048,-8.34692,16.0,1.0,0,2.27631, it was struggling just to keep its head above water
+particles,Bridge,10,16,11,full,0.625,1.0,0.9375,2.11469,-4.86925,-4.23232,16.0,1.0,0,7.56714," now, los-"" that waster, and"
+particles,LocalFilter,10,16,12,none,0.0,0.0,0.5625,7.39547,-17.02869,-7.05262,16.0,1.0,0,2.41646," this storm was stronger.
+ It tore the"
+particles,Bridge,10,16,12,full,0.0,0.0,0.64583,6.40625,-14.75094,-13.72741,16.0,1.0,0,7.11893," now it was a silent witness, as the rain"
+particles,LocalFilter,10,16,13,none,0.0,0.0,0.5625,8.47683,-19.51863,-11.9138,16.0,1.0,0,2.38194, now all it could do was warn its marin
+particles,Bridge,10,16,13,full,0.99945,1.0,0.99984,1.50249,-3.4596,-3.43128,8.95062,0.55941,0,6.28721," never for this long.
+ True and enough,"
+particles,LocalFilter,10,16,14,none,0.0,0.0,0.5625,7.95483,-18.31668,-8.96065,16.0,1.0,0,2.3124, the storm had done for it now. It was
+particles,Bridge,10,16,14,full,0.0,0.0,0.5,7.24497,-16.68217,-16.66097,15.99951,0.99997,0,5.91315," now, with the wind's power, its"

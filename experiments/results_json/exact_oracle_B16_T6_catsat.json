@@ -1,0 +1,132 @@
+{
+  "summary": {
+    "n_sequences": 7529536,
+    "log_Z": -13.119317605330082,
+    "kl_local_vs_exact": 11.675385284104923,
+    "kl_identity": 11.67538528410492,
+    "reverse_kl": 7.15725473148278,
+    "total_variation": 0.9793577892445209,
+    "mean_S_under_q": -24.794702889435,
+    "std_S_under_q": 4.842251857594918,
+    "leaked_mass": 0.0,
+    "checks": {
+      "sum_q_plus_leak": 0.9999999999999999,
+      "telescoping_max_abs_err": 0.0,
+      "kl_nonneg": true,
+      "kl_two_ways_agree": 3.552713678800501e-15
+    },
+    "problems": []
+  },
+  "ggml_validation": null,
+  "args": {
+    "model_dir": "/Users/minh/Projects/llamppl/models/TinyLlama-1.1B-Chat-v1.0",
+    "prompt": "The cat sat",
+    "branch": 16,
+    "depth": 6,
+    "precision": "q4_0_sim",
+    "device": "mps",
+    "chunk": 512,
+    "dry_run": false,
+    "validate_vocab": true,
+    "vocab_mismatch_tol": 0.001,
+    "vprime_mode": "plain",
+    "allow_inactive_constraint": false,
+    "no_constraint": false,
+    "dump_ggml_logits": null,
+    "validate_against_ggml": null,
+    "ggml_ref": "/private/tmp/claude-501/-Users-minh-Projects-llamppl/f4d82731-6ea4-43cc-bc9b-4c004d0f8ee2/scratchpad/ggml_ref.npz",
+    "ggml_kl_tol": 0.05,
+    "strict": true,
+    "tag": "B16_T6_catsat",
+    "output_dir": "experiments"
+  },
+  "vprime": [
+    373,
+    701,
+    297,
+    472,
+    1623,
+    727,
+    491,
+    1603,
+    411,
+    29892,
+    4891,
+    25970,
+    17620,
+    1250,
+    380,
+    2446
+  ],
+  "vprime_strings": [
+    " on",
+    " up",
+    " in",
+    " at",
+    " down",
+    " there",
+    " by",
+    " still",
+    " with",
+    ",",
+    " cross",
+    " quietly",
+    " beside",
+    " back",
+    " st",
+    " next"
+  ],
+  "wall_time_s": 379.7409393750131,
+  "cost_estimate": {
+    "internal_nodes": 1118481,
+    "leaves_upper_bound": 16777216,
+    "token_forwards": 9991764,
+    "pflop": 21.9818808,
+    "hours_at_1_tflops": 6.106078,
+    "hours_at_5_tflops": 1.2212155999999998,
+    "hours_at_10_tflops": 0.6106077999999999
+  },
+  "level_stats": {
+    "levels": [
+      {
+        "depth": 1,
+        "parents": 1,
+        "children": 14,
+        "seconds": 0.013226874987594783
+      },
+      {
+        "depth": 2,
+        "parents": 14,
+        "children": 196,
+        "seconds": 0.21173516602721065
+      },
+      {
+        "depth": 3,
+        "parents": 196,
+        "children": 2744,
+        "seconds": 0.1639074580743909
+      },
+      {
+        "depth": 4,
+        "parents": 2744,
+        "children": 38416,
+        "seconds": 1.257875332958065
+      },
+      {
+        "depth": 5,
+        "parents": 38416,
+        "children": 537824,
+        "seconds": 18.532189250108786
+      },
+      {
+        "depth": 6,
+        "parents": 537824,
+        "children": 7529536,
+        "seconds": 358.35403566702735
+      }
+    ]
+  },
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "python": "3.12.14",
+  "numpy": "2.5.3"
+}

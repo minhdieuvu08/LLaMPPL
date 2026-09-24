@@ -1,0 +1,478 @@
+prompt_key,prompt_label,sweep,arm,bridge_len,particles,repeat,twist,exact_match_rate,exact_match_any,suffix_token_agreement,log10_rejection_attempts,mean_log_p_suffix,best_log_p_suffix,ess,ess_fraction,dead_ends,wall_time_s,bridge_text
+narrative,Narrative,multi_prompt,LocalFilter,5,8,0,none,0.0,0.0,0.5,7.60038,-17.50051,-13.39429,8.0,1.0,0,0.84225, its spirit was fading
+narrative,Narrative,multi_prompt,Bridge,5,8,0,full,0.0,0.0,0.83333,1.69866,-3.91132,-3.91132,8.0,1.0,0,1.94486," when it was destroyed,"
+narrative,Narrative,multi_prompt,LocalFilter,5,8,1,none,0.0,0.0,0.5625,5.80769,-13.37269,-6.89117,8.0,1.0,0,0.92649, it held no more.
+narrative,Narrative,multi_prompt,Bridge,5,8,1,full,0.0,0.0,0.83333,1.83438,-4.22381,-4.22381,8.0,1.0,0,1.60515," not for another year,"
+narrative,Narrative,multi_prompt,LocalFilter,5,8,2,none,0.0,0.0,0.5,7.62624,-17.56007,-12.70452,8.0,1.0,0,0.8193," this time, it would"
+narrative,Narrative,multi_prompt,Bridge,5,8,2,full,0.0,0.0,0.66624,6.22171,-14.32601,-14.23399,7.02693,0.87837,0,1.58681, now the wind and waves
+narrative,Narrative,multi_prompt,LocalFilter,5,8,3,none,0.0,0.0,0.5625,6.62603,-15.257,-8.3421,8.0,1.0,0,0.79247, it had never wander
+narrative,Narrative,multi_prompt,Bridge,5,8,3,full,0.0,0.0,0.64319,7.61982,-17.54528,-16.86145,5.67998,0.71,0,1.42529, now it seemed like the
+narrative,Narrative,multi_prompt,LocalFilter,5,8,4,none,0.0,0.0,0.58333,6.7573,-15.55927,-12.76961,8.0,1.0,0,0.72691, the storm always came just
+narrative,Narrative,multi_prompt,Bridge,5,8,4,full,0.0,0.0,0.83333,4.34768,-10.0109,-10.0109,8.0,1.0,0,2.05469," its spirit, moved by"
+narrative,Narrative,multi_prompt,LocalFilter,5,8,5,none,0.0,0.0,0.58333,7.90781,-18.20841,-13.5033,8.0,1.0,0,0.84927, the storm had finally taken
+narrative,Narrative,multi_prompt,Bridge,5,8,5,full,0.0,0.0,0.50583,4.19796,-9.66615,-9.49269,4.08746,0.51093,0,1.61737," when the storm hit,"
+narrative,Narrative,multi_prompt,LocalFilter,5,8,6,none,0.0,0.0,0.60417,7.16232,-16.49185,-10.82419,8.0,1.0,0,0.75511, it was now ghost
+narrative,Narrative,multi_prompt,Bridge,5,8,6,full,0.0,0.0,0.5,3.52432,-8.11504,-8.11504,8.0,1.0,0,1.11989," now it was gone,"
+narrative,Narrative,multi_prompt,LocalFilter,5,8,7,none,0.0,0.0,0.5625,8.0945,-18.63828,-11.74243,8.0,1.0,0,0.76293, now it glowed
+narrative,Narrative,multi_prompt,Bridge,5,8,7,full,0.0,0.0,0.625,5.35453,-12.32927,-11.46642,8.0,1.0,0,1.46015, now it seemed ancient and
+narrative,Narrative,multi_prompt,LocalFilter,5,8,8,none,0.0,0.0,0.58333,8.39561,-19.33161,-11.55101,8.0,1.0,0,0.78577, not long enough to protect
+narrative,Narrative,multi_prompt,Bridge,5,8,8,full,0.0,0.0,0.8125,1.79979,-4.14418,-3.68054,8.0,1.0,0,1.88967," now ...
+        ..."
+narrative,Narrative,multi_prompt,LocalFilter,5,8,9,none,0.0,0.0,0.54167,6.98712,-16.08844,-7.04132,8.0,1.0,0,0.73515, it was doomed to
+narrative,Narrative,multi_prompt,Bridge,5,8,9,full,0.0,0.0,0.64583,6.51562,-15.00277,-13.61566,8.0,1.0,0,1.21019, now it faced inland
+narrative,Narrative,multi_prompt,LocalFilter,5,8,10,none,0.0,0.0,0.60417,7.73585,-17.81245,-6.14405,8.0,1.0,0,0.73506, now it was shutter
+narrative,Narrative,multi_prompt,Bridge,5,8,10,full,0.0,0.0,0.66667,2.57272,-5.9239,-5.9239,8.0,1.0,0,1.53616," now, and then,"
+narrative,Narrative,multi_prompt,LocalFilter,5,8,11,none,0.0,0.0,0.5625,7.92655,-18.25156,-10.49387,8.0,1.0,0,0.75187," now, it was more"
+narrative,Narrative,multi_prompt,Bridge,5,8,11,full,0.0,0.0,0.57234,7.29297,-16.79268,-16.34702,6.52451,0.81556,0,1.1746, though it held onto its
+narrative,Narrative,multi_prompt,LocalFilter,5,8,12,none,0.0,0.0,0.47917,8.79069,-20.24132,-16.08046,8.0,1.0,0,0.74457, the nights were growing
+narrative,Narrative,multi_prompt,Bridge,5,8,12,full,0.0,0.0,0.66667,4.9587,-11.41783,-11.41783,8.0,1.0,0,1.52292, now began to crack and
+narrative,Narrative,multi_prompt,LocalFilter,5,8,13,none,0.0,0.0,0.625,6.32886,-14.57274,-7.6767,8.0,1.0,0,0.71557, the storm somehow missed the
+narrative,Narrative,multi_prompt,Bridge,5,8,13,full,0.0,0.0,0.6655,6.08926,-14.02104,-13.27481,4.36534,0.54567,0,1.344," now, a hundred more"
+narrative,Narrative,multi_prompt,LocalFilter,5,8,14,none,0.0,0.0,0.58333,7.93271,-18.26574,-12.18163,8.0,1.0,0,0.70128, now it was endanger
+narrative,Narrative,multi_prompt,Bridge,5,8,14,full,0.0,0.0,0.5,5.24299,-12.07242,-12.04263,5.08251,0.63531,0,1.34856," now, with lightning"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,0,none,0.125,1.0,0.58333,6.23955,-14.3671,-2.69169,8.0,1.0,0,1.0501, now stood lonely and unyielding to
+narrative,Narrative,multi_prompt,Bridge,10,8,0,full,0.0,0.0,0.5625,7.19245,-16.56122,-15.84753,8.0,1.0,0,3.26417," now, that beat-up old structure with a"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,1,none,0.0,0.0,0.5,6.13148,-14.11825,-8.62659,8.0,1.0,0,1.07129, the storm threw everything into a panic. The
+narrative,Narrative,multi_prompt,Bridge,10,8,1,full,0.0,0.0,0.8125,4.30327,-9.90864,-9.88535,8.0,1.0,0,3.56644," now, as it stood,
+company of guys"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,2,none,0.0,0.0,0.58333,8.32289,-19.16416,-8.60773,8.0,1.0,0,1.04707, the storm had finally taken it. Watching in
+narrative,Narrative,multi_prompt,Bridge,10,8,2,full,0.0,0.0,0.5,6.83458,-15.73721,-15.41641,8.0,1.0,0,2.75556," now it was gone forever, and the storm that"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,3,none,0.0,0.0,0.58333,7.24807,-16.68929,-9.81795,8.0,1.0,0,1.03348," it was almost time to go.
+The b"
+narrative,Narrative,multi_prompt,Bridge,10,8,3,full,0.0,0.0,0.5,5.91639,-13.623,-13.28556,8.0,1.0,0,3.56614," now it was gone.
+A memory, it"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,4,none,0.0,0.0,0.54167,8.69982,-20.03208,-14.52695,8.0,1.0,0,1.0632," the storm continued to wrough with it, pulling"
+narrative,Narrative,multi_prompt,Bridge,10,8,4,full,0.0,0.0,0.64583,5.12959,-11.81133,-11.11575,8.0,1.0,0,3.26952," now it was standing proudly tall, holding onto"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,5,none,0.0,0.0,0.5625,7.53914,-17.3595,-12.69041,8.0,1.0,0,1.03225, it looked like a Saturday-night toy.
+narrative,Narrative,multi_prompt,Bridge,10,8,5,full,0.0,0.0,0.66667,3.00651,-6.92275,-6.92275,8.0,1.0,0,3.60962," now for so called reasons, the winds of"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,6,none,0.0,0.0,0.60417,6.69808,-15.42291,-5.96523,8.0,1.0,0,1.05483," the storm had finally taken it.
+
+3"
+narrative,Narrative,multi_prompt,Bridge,10,8,6,full,0.0,0.0,0.64583,6.05285,-13.93721,-13.48664,8.0,1.0,0,3.90947," now stood again, somehow, and as a new"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,7,none,0.0,0.0,0.625,7.07696,-16.2953,-9.13588,8.0,1.0,0,1.05612, its tape had slipped off from the crash
+narrative,Narrative,multi_prompt,Bridge,10,8,7,full,0.0,0.0,0.83333,3.86357,-8.89621,-8.40476,8.0,1.0,0,2.9912," now all was silent. The end.\
+ "
+narrative,Narrative,multi_prompt,LocalFilter,10,8,8,none,0.0,0.0,0.5,7.68402,-17.69311,-8.17646,8.0,1.0,0,1.07046, it was fallen; the ocean crashed and cre
+narrative,Narrative,multi_prompt,Bridge,10,8,8,full,0.0,0.0,0.60864,6.84768,-15.76736,-14.5644,5.09057,0.63632,0,3.45911," after the storm passed through | now, it was"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,9,none,0.0,0.0,0.5,8.4851,-19.53766,-13.85428,8.0,1.0,0,1.05665, it was never able to handle the storms.
+narrative,Narrative,multi_prompt,Bridge,10,8,9,full,0.0,0.0,0.83333,4.0249,-9.26769,-9.26769,8.0,1.0,0,3.86782," tar, water and age now threatened.
+ to"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,10,none,0.0,0.0,0.58333,8.52509,-19.62975,-14.98403,8.0,1.0,0,1.04558," now, in the blustery howls of"
+narrative,Narrative,multi_prompt,Bridge,10,8,10,full,0.0,0.0,0.75,3.03196,-6.98135,-6.83028,8.0,1.0,0,2.81678," now it cried out to heaven for grace, for"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,11,none,0.0,0.0,0.47917,7.63813,-17.58745,-10.95966,8.0,1.0,0,1.02342, it served no purpose in this modern world. The
+narrative,Narrative,multi_prompt,Bridge,10,8,11,full,0.0,0.0,0.5,4.28996,-9.87799,-9.75228,8.0,1.0,0,3.31923," the storm it had served was now gone.
+"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,12,none,0.0,0.0,0.52083,6.50985,-14.98947,-9.17301,8.0,1.0,0,0.98308, now its arms swayed drunkenly
+narrative,Narrative,multi_prompt,Bridge,10,8,12,full,0.0,0.0,0.79167,4.15909,-9.57666,-8.92538,8.0,1.0,0,3.13857," it had never known what to quote""])
+ "
+narrative,Narrative,multi_prompt,LocalFilter,10,8,13,none,0.0,0.0,0.6875,6.82507,-15.7153,-12.01468,8.0,1.0,0,1.06743, all that was left now was an abandoned shell cl
+narrative,Narrative,multi_prompt,Bridge,10,8,13,full,0.0,0.0,0.49997,6.99628,-16.10952,-16.07802,6.95321,0.86915,0,3.06025," now, battered by wind and rain, it"
+narrative,Narrative,multi_prompt,LocalFilter,10,8,14,none,0.0,0.0,0.5,7.45471,-17.16511,-9.45481,8.0,1.0,0,1.07693," on that day, the storm suddenly appeared and carried"
+narrative,Narrative,multi_prompt,Bridge,10,8,14,full,0.0,0.0,0.5,2.98126,-6.8646,-6.8646,8.0,1.0,0,3.35073," now, empty and forgotten.
+Tonight"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,0,none,0.0,0.0,0.5625,8.05523,-18.54784,-8.15038,8.0,1.0,0,1.74743," the storm had taken it. The wind and rain battered another year, and even this one seemed"
+narrative,Narrative,multi_prompt,Bridge,20,8,0,full,0.0,0.0,0.75,3.45133,-7.94699,-7.73662,8.0,1.0,0,7.04878," eventually, it was time. The old gwew! Sure enough, As soon as I saw"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,1,none,0.0,0.0,0.5,8.05162,-18.53955,-11.45489,8.0,1.0,0,2.57816," Holden was sure it was closing in on him. He was alone, with no electricity,"
+narrative,Narrative,multi_prompt,Bridge,20,8,1,full,0.0,0.0,0.66653,2.01101,-4.63052,-4.61632,6.03741,0.75468,0,5.98292," now its time was up.
+And as the wind gathered strength outside, inside, that night,"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,2,none,0.0,0.0,0.58333,8.5088,-19.59223,-12.35334,8.0,1.0,0,1.80215," in a single nightmare hour, it crumbled and withered away.
+ Death had claimed"
+narrative,Narrative,multi_prompt,Bridge,20,8,2,full,0.0,0.0,0.66667,5.54271,-12.76257,-11.37538,8.0,1.0,0,8.00304," still, its light showed just how much work remained to be done.
+ In his darkest moments"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,3,none,0.0,0.0,0.60417,6.33421,-14.58506,-5.236,8.0,1.0,0,2.06113," no matter how long the storm lasted, the lens of the lens would shatter."
+narrative,Narrative,multi_prompt,Bridge,20,8,3,full,0.0,0.0,0.83305,3.1247,-7.19488,-7.18474,4.01368,0.50171,0,10.88418," no longer.
+ As if it understood, it felt, and when it spoke it said:
+"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,4,none,0.0,0.0,0.5,9.32152,-21.46359,-12.36783,8.0,1.0,0,3.15191," now it was nothing more than a ruin, a whitewashed tower at the end of a"
+narrative,Narrative,multi_prompt,Bridge,20,8,4,full,0.0,0.0,0.66667,3.40916,-7.84989,-7.84989,8.0,1.0,0,8.85215," now it seemed to be fighting back.
+ It's like the storm took it, 
+"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,5,none,0.0,0.0,0.60417,7.44403,-17.14051,-6.33153,8.0,1.0,0,2.04778," it was finally gone. 
+April 11, 2020 
+"
+narrative,Narrative,multi_prompt,Bridge,20,8,5,full,1.0,1.0,1.0,1.90502,-4.38648,-4.38648,8.0,1.0,0,9.51255," now, overcast, with warning signs, and even it seemed like it, just ended. But"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,6,none,0.0,0.0,0.54167,9.94061,-22.88911,-17.27113,8.0,1.0,0,2.06424," when it was first built, the warnings wouldn't work. They were too weak for the g"
+narrative,Narrative,multi_prompt,Bridge,20,8,6,full,0.0,0.0,0.83333,5.24699,-12.08164,-11.07792,8.0,1.0,0,9.50015," when tomorrow morning rolled around, the mist finally cleared and the winds brought
+ 
+ a"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,7,none,0.0,0.0,0.60417,9.39703,-21.63746,-14.33794,8.0,1.0,0,2.17985," the storm finally took it.
+ The old lighthouse had stood for a hundred years but the"
+narrative,Narrative,multi_prompt,Bridge,20,8,7,full,0.0,0.0,0.66667,2.3097,-5.31829,-5.15511,4.50708,0.56339,0,9.32612," now,
+ As a square quartering beam struck earth,
+ I thought that maybe, perhaps,"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,8,none,0.0,0.0,0.52083,7.70081,-17.73177,-10.63172,8.0,1.0,0,2.05423," its days seemed meaningless now. The eerie rain outside angrily beat on the roof,"
+narrative,Narrative,multi_prompt,Bridge,20,8,8,full,1.0,1.0,1.0,1.13526,-2.61403,-2.61403,8.0,1.0,0,8.48883," it still held its own — and so did the storm.
+ Remember, the end.
+ When"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,9,none,0.0,0.0,0.45833,7.86982,-18.12092,-13.69908,8.0,1.0,0,2.03259," it still cast a shadow over the surrounding kelp, struggling to keep it afloat against the"
+narrative,Narrative,multi_prompt,Bridge,20,8,9,full,0.0,0.0,0.625,5.01148,-11.53936,-10.33151,8.0,1.0,0,10.37678," can better detect if in part @12, it takes course to come for which & its less"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,10,none,0.0,0.0,0.58333,8.03803,-18.50824,-9.08357,8.0,1.0,0,1.97766," it was almost gone after the transformation. The winds seemed stronger and fiercer, as if the"
+narrative,Narrative,multi_prompt,Bridge,20,8,10,full,0.0,0.0,0.83333,3.23395,-7.44645,-6.86074,8.0,1.0,0,5.59237," now, because of a hurricane's strength and no anticipation, it was gone."
+narrative,Narrative,multi_prompt,LocalFilter,20,8,11,none,0.0,0.0,0.52083,7.96208,-18.33337,-3.92246,8.0,1.0,0,2.00425," it was nothing more than a shadow in the face of the storm. It was silent, like a"
+narrative,Narrative,multi_prompt,Bridge,20,8,11,full,0.0,0.0,0.66667,3.74288,-8.61829,-8.573,8.0,1.0,0,7.07764," now, with no sign of life, it sank into darkness and rain. But, for now"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,12,none,0.0,0.0,0.52083,8.56274,-19.71643,-15.54334,8.0,1.0,0,1.79223," eventually it too had passed away into the unknown. The sea rose up and carried it away, leaving"
+narrative,Narrative,multi_prompt,Bridge,20,8,12,full,0.0,0.0,0.66667,4.86453,-11.201,-11.201,8.0,1.0,0,6.90042," eventually, all signs of life were gone, and it was time for Dan to leave.
+ There"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,13,none,0.0,0.0,0.45833,10.43649,-24.03091,-14.22094,8.0,1.0,0,1.73136," now it was needle in the back of life.
+ 
+ - Cold eye rests on"
+narrative,Narrative,multi_prompt,Bridge,20,8,13,full,0.0,0.0,0.72917,5.19971,-11.97278,-9.53206,8.0,1.0,0,6.79496," now, with no wind and no rain, it seemed like never.
+ with nothing else close by"
+narrative,Narrative,multi_prompt,LocalFilter,20,8,14,none,0.0,0.0,0.52083,6.76539,-15.57788,-7.11584,8.0,1.0,0,1.73695, it couldn't stand against the fury of the waves that beat against it. The mast
+narrative,Narrative,multi_prompt,Bridge,20,8,14,full,0.0,0.0,0.5,6.4853,-14.93295,-14.43462,8.0,1.0,0,6.6249," its days were numbered.
+It was time to strike, and then blocks of light would be"
+technical,Technical,multi_prompt,LocalFilter,5,8,0,none,0.0,0.0,0.7,7.65403,-17.62406,-12.34917,8.0,1.0,0,0.64454," have:
+J ="
+technical,Technical,multi_prompt,Bridge,5,8,0,full,0.0,0.0,0.8,7.01152,-16.14463,-15.00438,8.0,1.0,0,1.70006, need to get the gradient
+technical,Technical,multi_prompt,LocalFilter,5,8,1,none,0.0,0.0,0.75,7.00277,-16.12448,-11.33207,8.0,1.0,0,0.64764, need to compute the derivative
+technical,Technical,multi_prompt,Bridge,5,8,1,full,0.0,0.0,0.8,6.49234,-14.94916,-14.69472,8.0,1.0,0,1.5739, need to compute its gradient
+technical,Technical,multi_prompt,LocalFilter,5,8,2,none,0.0,0.0,0.625,6.79019,-15.63499,-9.53918,8.0,1.0,0,0.64978, note that under standard assumptions
+technical,Technical,multi_prompt,Bridge,5,8,2,full,0.0,0.0,0.78878,7.54535,-17.37381,-16.84349,5.91843,0.7398,0,1.30413, need to calculate the gradient
+technical,Technical,multi_prompt,LocalFilter,5,8,3,none,0.0,0.0,0.7,8.09102,-18.63027,-13.69337,8.0,1.0,0,0.55567, need to compute the partial
+technical,Technical,multi_prompt,Bridge,5,8,3,full,0.0,0.0,0.8,6.27533,-14.44949,-13.79642,8.0,1.0,0,1.26808, need to determine the loss
+technical,Technical,multi_prompt,LocalFilter,5,8,4,none,0.0,0.0,0.725,7.71281,-17.75941,-15.39473,8.0,1.0,0,0.65525, find the derivative of the
+technical,Technical,multi_prompt,Bridge,5,8,4,full,0.0,0.0,0.8,6.15965,-14.18312,-14.00506,8.0,1.0,0,1.50281, need to take the chain
+technical,Technical,multi_prompt,LocalFilter,5,8,5,none,0.0,0.0,0.7,6.50091,-14.96889,-12.34306,8.0,1.0,0,0.64511, obtain the conditioned derivative
+technical,Technical,multi_prompt,Bridge,5,8,5,full,0.0,0.0,0.72319,4.95875,-11.41794,-10.55048,4.75433,0.59429,0,1.57503," match the gradient to,"
+technical,Technical,multi_prompt,LocalFilter,5,8,6,none,0.0,0.0,0.625,7.04855,-16.22989,-11.12531,8.0,1.0,0,0.56068, assume that the weight vectors
+technical,Technical,multi_prompt,Bridge,5,8,6,full,0.0,0.0,0.6,3.97678,-9.15687,-9.15687,8.0,1.0,0,1.57084, multiply the activation function uses
+technical,Technical,multi_prompt,LocalFilter,5,8,7,none,0.0,0.0,0.575,7.94229,-18.2878,-12.53842,8.0,1.0,0,0.59823," apply the chain rule,"
+technical,Technical,multi_prompt,Bridge,5,8,7,full,0.0,0.0,0.8,3.88271,-8.94027,-8.51002,8.0,1.0,0,1.35525, need to actualy mention
+technical,Technical,multi_prompt,LocalFilter,5,8,8,none,0.0,0.0,0.725,7.20367,-16.58705,-14.40763,8.0,1.0,0,0.69058, differentiate the loss with
+technical,Technical,multi_prompt,Bridge,5,8,8,full,0.0,0.0,0.8,1.50408,-3.46327,-3.46327,8.0,1.0,0,1.5392," specify the architecture, then"
+technical,Technical,multi_prompt,LocalFilter,5,8,9,none,0.0,0.0,0.65,6.81569,-15.6937,-12.54991,8.0,1.0,0,0.61557, compute the gradient with respect
+technical,Technical,multi_prompt,Bridge,5,8,9,full,0.0,0.0,0.79219,7.51917,-17.31353,-17.10485,4.11752,0.51469,0,1.06007, need to differentiate the
+technical,Technical,multi_prompt,LocalFilter,5,8,10,none,0.125,1.0,0.775,7.29902,-16.80662,-2.37289,8.0,1.0,0,0.63876, need to take the derivative
+technical,Technical,multi_prompt,Bridge,5,8,10,full,0.0,0.0,0.8,7.4283,-17.1043,-15.78355,8.0,1.0,0,1.44071, need to apply the chain
+technical,Technical,multi_prompt,LocalFilter,5,8,11,none,0.0,0.0,0.75,7.59348,-17.48463,-12.50079,8.0,1.0,0,0.56259, apply the theorem that says
+technical,Technical,multi_prompt,Bridge,5,8,11,full,0.0,0.0,0.775,6.93451,-15.96729,-15.57382,8.0,1.0,0,1.28307, need to define its gradient
+technical,Technical,multi_prompt,LocalFilter,5,8,12,none,0.0,0.0,0.575,7.95521,-18.31756,-15.88651,8.0,1.0,0,0.44908, need to compute the partial
+technical,Technical,multi_prompt,Bridge,5,8,12,full,0.0,0.0,0.7,6.01341,-13.84639,-13.63736,8.0,1.0,0,1.20084, differentiate the loss function
+technical,Technical,multi_prompt,LocalFilter,5,8,13,none,0.0,0.0,0.7,7.6072,-17.51623,-15.67517,8.0,1.0,0,0.62236, need to compute the full
+technical,Technical,multi_prompt,Bridge,5,8,13,full,0.0,0.0,0.625,6.82598,-15.71739,-15.3867,8.0,1.0,0,1.37331, compute the equal pointing gradient
+technical,Technical,multi_prompt,LocalFilter,5,8,14,none,0.0,0.0,0.7,6.78318,-15.61884,-9.63156,8.0,1.0,0,0.665, note that: (y
+technical,Technical,multi_prompt,Bridge,5,8,14,full,0.0,0.0,0.8,7.49675,-17.2619,-16.29303,8.0,1.0,0,1.25154, need to take the derivative
+technical,Technical,multi_prompt,LocalFilter,10,8,0,none,0.0,0.0,0.65,8.33228,-19.18579,-14.48727,8.0,1.0,0,0.99632, neglect any non-zero gradients (i.
+technical,Technical,multi_prompt,Bridge,10,8,0,full,0.0,0.0,0.8,6.1426,-14.14386,-13.4915,8.0,1.0,0,2.68035, need to understand how to differentiate the cost function
+technical,Technical,multi_prompt,LocalFilter,10,8,1,none,0.0,0.0,0.65,8.43855,-19.43048,-12.56283,8.0,1.0,0,0.97081," apply the chain rule.
+ The formula for the"
+technical,Technical,multi_prompt,Bridge,10,8,1,full,0.0,0.0,0.8,5.50045,-12.66526,-12.36684,8.0,1.0,0,3.22479, need to define the error function and then compute the
+technical,Technical,multi_prompt,LocalFilter,10,8,2,none,0.0,0.0,0.675,7.74089,-17.82405,-12.88296,8.0,1.0,0,0.93868," derive the derivative properly. Specifically, we take the"
+technical,Technical,multi_prompt,Bridge,10,8,2,full,0.0,0.0,0.8,7.5522,-17.38958,-16.16243,8.0,1.0,0,2.60097, need to compute the derivative of the loss function with
+technical,Technical,multi_prompt,LocalFilter,10,8,3,none,0.0,0.0,0.65,8.21527,-18.91636,-15.65754,8.0,1.0,0,1.005, apply the chain rule to differentiate the loss function
+technical,Technical,multi_prompt,Bridge,10,8,3,full,0.0,0.0,0.8,2.07676,-4.78191,-4.78191,8.0,1.0,0,2.78845, need to compute the gradient of the activation functions and
+technical,Technical,multi_prompt,LocalFilter,10,8,4,none,0.0,0.0,0.575,8.1297,-18.71933,-13.50233,8.0,1.0,0,0.96533, need to compute the gradient of the loss function with
+technical,Technical,multi_prompt,Bridge,10,8,4,full,1.0,1.0,1.0,0.95031,-2.18817,-2.18817,8.0,1.0,0,3.68204," need to differentiate the loss function, and then"
+technical,Technical,multi_prompt,LocalFilter,10,8,5,none,0.0,0.0,0.7,6.9211,-15.93643,-11.38612,8.0,1.0,0,0.93588, differentiate the loss from the wrong regression problem by
+technical,Technical,multi_prompt,Bridge,10,8,5,full,0.0,0.0,0.8,5.33485,-12.28394,-12.26331,8.0,1.0,0,3.3223, manually check whether the gradient norm vs PyTorch
+technical,Technical,multi_prompt,LocalFilter,10,8,6,none,0.0,0.0,0.65,7.54208,-17.36627,-13.55824,8.0,1.0,0,1.18034, take the derivative with respect to each weight (which
+technical,Technical,multi_prompt,Bridge,10,8,6,full,0.0,0.0,0.775,6.36528,-14.65659,-13.78303,8.0,1.0,0,3.59507, need to compute vectorial derivative of the loss with
+technical,Technical,multi_prompt,LocalFilter,10,8,7,none,0.125,1.0,0.725,6.74851,-15.53901,-1.08538,8.0,1.0,0,1.12168, separate the loss function and its second derivatives into their
+technical,Technical,multi_prompt,Bridge,10,8,7,full,0.0,0.0,0.8,6.75887,-15.56288,-15.03419,5.19618,0.64952,0,3.13153, needed to find the weight vectors that best matched the
+technical,Technical,multi_prompt,LocalFilter,10,8,8,none,0.0,0.0,0.65,7.96351,-18.33665,-13.48203,8.0,1.0,0,0.95588, apply the chain rule to write the slope of the
+technical,Technical,multi_prompt,Bridge,10,8,8,full,0.0,0.0,0.79954,1.43019,-3.29313,-3.27966,7.03217,0.87902,0,3.05604," derivatives can sometimes be identified, we might want to"
+technical,Technical,multi_prompt,LocalFilter,10,8,9,none,0.0,0.0,0.7,8.22088,-18.92927,-14.28601,8.0,1.0,0,1.14362, use the chain rule to apply the implicit differentiation
+technical,Technical,multi_prompt,Bridge,10,8,9,full,0.0,0.0,0.7192,5.79327,-13.33949,-12.10228,6.36397,0.7955,0,3.96619," need to know what gradient is:
+ gradient of"
+technical,Technical,multi_prompt,LocalFilter,10,8,10,none,0.0,0.0,0.625,7.34933,-16.92245,-12.88429,8.0,1.0,0,0.98649, use the chain rule to multiply the weight update by
+technical,Technical,multi_prompt,Bridge,10,8,10,full,0.0,0.0,0.6,3.66686,-8.44325,-8.44325,8.0,1.0,0,3.78631, use the chain rule and from the left and then
+technical,Technical,multi_prompt,LocalFilter,10,8,11,none,0.0,0.0,0.775,7.44102,-17.13358,-13.62002,8.0,1.0,0,1.03316, find the partial derivative J α *dx/d
+technical,Technical,multi_prompt,Bridge,10,8,11,full,0.0,0.0,0.8,6.06651,-13.96867,-13.27155,4.17547,0.52193,0,3.20158, can differentiate the loss with respect to the above
+technical,Technical,multi_prompt,LocalFilter,10,8,12,none,0.125,1.0,0.75,7.28779,-16.78075,-2.40226,8.0,1.0,0,0.95615," define the dynamic range in the graph as:
+"
+technical,Technical,multi_prompt,Bridge,10,8,12,full,0.0,0.0,0.79993,5.6599,-13.03241,-12.90667,4.53729,0.56716,0,3.37457, need to define a function that can efficiently compute the
+technical,Technical,multi_prompt,LocalFilter,10,8,13,none,0.0,0.0,0.675,7.86054,-18.09956,-15.6559,8.0,1.0,0,0.9549, use the chain rule to set a Relu later
+technical,Technical,multi_prompt,Bridge,10,8,13,full,0.0,0.0,0.6,3.44927,-7.94223,-7.8858,8.0,1.0,0,3.27924, standardize the variables to be in practice we will
+technical,Technical,multi_prompt,LocalFilter,10,8,14,none,0.0,0.0,0.625,7.34481,-16.91205,-12.44279,8.0,1.0,0,0.98238, compute the error and gradient for a randomly sampled
+technical,Technical,multi_prompt,Bridge,10,8,14,full,0.0,0.0,0.8,6.4584,-14.87103,-14.25429,7.31903,0.91488,0,2.86693, need to define the function that will actually take the
+technical,Technical,multi_prompt,LocalFilter,20,8,0,none,0.0,0.0,0.6,7.78875,-17.93425,-12.80304,8.0,1.0,0,1.78968, compute a differential of the loss w.r.t the weights with respect to the current estimate the
+technical,Technical,multi_prompt,Bridge,20,8,0,full,0.0,0.0,0.8,5.49584,-12.65464,-12.11034,5.11686,0.63961,0,6.12365, need to compute the gradient of the input to the RNN cell and then linearly combine and scale
+technical,Technical,multi_prompt,LocalFilter,20,8,1,none,0.0,0.0,0.675,6.96107,-16.02846,-10.97424,8.0,1.0,0,1.67961," apply the chain rule: where:
+
+So, apply the chain rule to compute the gradient with"
+technical,Technical,multi_prompt,Bridge,20,8,1,full,0.0,0.0,0.8,7.48075,-17.22505,-16.40124,8.0,1.0,0,6.95746," must compute the derivative of the &=:
+ 
+To do this, we can use the chain"
+technical,Technical,multi_prompt,LocalFilter,20,8,2,none,0.0,0.0,0.625,7.32841,-16.87429,-8.93945,8.0,1.0,0,1.71631," note that the loss function is twice a function of the weights ReLU(W, b),"
+technical,Technical,multi_prompt,Bridge,20,8,2,full,0.91925,1.0,0.9677,1.07364,-2.47214,-2.22062,4.67491,0.58436,0,6.13627," need to compute the gradient of the loss function with respect to the input and the output, and then"
+technical,Technical,multi_prompt,LocalFilter,20,8,3,none,0.0,0.0,0.625,7.39509,-17.02782,-10.44641,8.0,1.0,0,1.81444, apply the chain rule to the gradient of the MSE loss over the nodes with weight 0 (
+technical,Technical,multi_prompt,Bridge,20,8,3,full,0.0,0.0,0.6,6.32747,-14.56955,-12.14956,8.0,1.0,0,7.41714," need to find the vector products (vector products with same indices):
+    = Gradients (List"
+technical,Technical,multi_prompt,LocalFilter,20,8,4,none,0.0,0.0,0.625,7.71377,-17.76162,-13.39222,8.0,1.0,0,1.95337," differentiate the loss function with respect to its arguments, which we found to be the weights. Find"
+technical,Technical,multi_prompt,Bridge,20,8,4,full,0.0,0.0,0.6,3.22656,-7.42944,-7.42944,8.0,1.0,0,6.98004," go over the loss to its components and multiply by the gradient step function:
+ ##
+ # We"
+technical,Technical,multi_prompt,LocalFilter,20,8,5,none,0.0,0.0,0.7,7.8056,-17.97305,-12.76566,8.0,1.0,0,1.72101, need to compute the gradient of the loss with respect to each weight. Divide the gradient by the
+technical,Technical,multi_prompt,Bridge,20,8,5,full,1.0,1.0,1.0,0.45174,-1.04017,-0.90811,8.0,1.0,0,6.58686, need to compute the l2 gradient and then vectorize it to simplify the query to which we will
+technical,Technical,multi_prompt,LocalFilter,20,8,6,none,0.0,0.0,0.625,7.94102,-18.28488,-15.80909,8.0,1.0,0,1.74516," apply the chain rule for derivative ""1,"" with the gradients computed from backward at the previous"
+technical,Technical,multi_prompt,Bridge,20,8,6,full,0.0,0.0,0.75,6.46096,-14.8769,-14.2961,8.0,1.0,0,7.45563," need to find a solution to the system, given by the weights at the first node and the variables"
+technical,Technical,multi_prompt,LocalFilter,20,8,7,none,0.0,0.0,0.625,7.88757,-18.1618,-15.06547,8.0,1.0,0,1.86275, need to obtain the Hessian -- a matrix that indicates the A^T A+gradient up
+technical,Technical,multi_prompt,Bridge,20,8,7,full,0.0,0.0,0.72681,4.92705,-11.34496,-10.78206,4.62515,0.57814,0,6.22635, substitute the inputs and middleeqrefs into the derivative and then take the chain rule and apply to rank
+technical,Technical,multi_prompt,LocalFilter,20,8,8,none,0.0,0.0,0.625,6.56169,-15.10886,-10.10482,8.0,1.0,0,1.79622," apply the chain rule:
+ \\ \\ (xi - y)^T (w - w) must"
+technical,Technical,multi_prompt,Bridge,20,8,8,full,0.0,0.0,0.725,6.98715,-16.0885,-16.08396,8.0,1.0,0,6.27666, apply it to the loss function and then take the derivatives. This should give you a gradient in the
+technical,Technical,multi_prompt,LocalFilter,20,8,9,none,0.0,0.0,0.55,7.35502,-16.93557,-8.81378,8.0,1.0,0,1.7995," differentiate the logistic loss with respect to the weights and sum over the weights:
+<?pol"
+technical,Technical,multi_prompt,Bridge,20,8,9,full,0.0,0.0,0.8,4.07331,-9.37914,-9.37914,8.0,1.0,0,9.05249, drop theilio currently to gradio and hopefully available texture and painful articles to derivatifenium
+technical,Technical,multi_prompt,LocalFilter,20,8,10,none,0.0,0.0,0.625,7.73242,-17.80455,-14.06994,8.0,1.0,0,1.74375," need to compute the Hessian matrix (in its unnormalized form).
+ The determinant"
+technical,Technical,multi_prompt,Bridge,20,8,10,full,0.0,0.0,0.8,5.0189,-11.55644,-11.14985,8.0,1.0,0,5.32046, apply the first order derivative of the loss with respect to the weight and then we need to multiply the
+technical,Technical,multi_prompt,LocalFilter,20,8,11,none,0.0,0.0,0.675,6.70683,-15.44305,-10.72508,8.0,1.0,0,2.09543, need to compute the gradient of the loss with respect to the inputs. This can be done using the
+technical,Technical,multi_prompt,Bridge,20,8,11,full,0.0,0.0,0.625,4.53067,-10.43226,-9.61314,8.0,1.0,0,7.20353," compute the gradient of the loss with respect to the activations and a/dW:
+!"
+technical,Technical,multi_prompt,LocalFilter,20,8,12,none,0.0,0.0,0.675,7.72768,-17.79364,-2.88729,8.0,1.0,0,1.76383," need to compute the Hessian matrix:
+ Take the partial derivative of the loss with respect to"
+technical,Technical,multi_prompt,Bridge,20,8,12,full,0.0,0.0,0.71089,5.29451,-12.19107,-11.72776,5.89926,0.73741,0,6.85409, need to make an assumption: we can assume derivatives multiply by weights to get. Let’s say
+technical,Technical,multi_prompt,LocalFilter,20,8,13,none,0.0,0.0,0.625,7.98886,-18.39503,-13.72756,8.0,1.0,0,1.7853," evaluate the derivative of the loss with respect to each weight at every node:
+ index = getCurrent"
+technical,Technical,multi_prompt,Bridge,20,8,13,full,0.0,0.0,0.775,6.92314,-15.94113,-15.14691,8.0,1.0,0,7.15812," need to compute the gradient with respect to each parameter, which we can do by setting the appropriate un"
+technical,Technical,multi_prompt,LocalFilter,20,8,14,none,0.0,0.0,0.6,7.39402,-17.02536,-11.18808,8.0,1.0,0,1.84414," apply the chain rule numerator and denominator by considering their product.
+ Given x and y as"
+technical,Technical,multi_prompt,Bridge,20,8,14,full,0.0,0.0,0.8,4.62622,-10.65226,-9.61229,8.0,1.0,0,6.23678, need to compute the gradient of the function and then take an ensemble of weights and perform the same step
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,0,none,0.0,0.0,0.8125,5.66945,-13.05439,-6.01958,8.0,1.0,0,0.55845, could not forgive him
+dialogue,Dialogue,multi_prompt,Bridge,5,8,0,full,0.0,0.0,0.66667,6.26691,-14.4301,-14.01595,5.04806,0.63101,0,1.77997, had lost all faith in
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,1,none,0.0,0.0,0.79167,6.53027,-15.03651,-7.74337,8.0,1.0,0,0.49753, could not forgive him
+dialogue,Dialogue,multi_prompt,Bridge,5,8,1,full,0.0,0.0,0.66667,6.93424,-15.96669,-15.96669,8.0,1.0,0,0.93027, still forgave him.
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,2,none,0.0,0.0,0.75,6.52385,-15.02171,-13.35419,8.0,1.0,0,0.54712, could not forgive him
+dialogue,Dialogue,multi_prompt,Bridge,5,8,2,full,0.0,0.0,0.83333,2.4218,-5.5764,-5.20571,8.0,1.0,0,1.88371, had ofed anyone who
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,3,none,0.0,0.0,0.77083,5.82813,-13.41978,-9.18191,8.0,1.0,0,0.55801, would never allow forgiveness
+dialogue,Dialogue,multi_prompt,Bridge,5,8,3,full,0.0,0.0,0.83333,6.1932,-14.26038,-12.46255,8.0,1.0,0,1.48278, did not need or want
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,4,none,0.0,0.0,0.8125,6.01817,-13.85734,-13.27595,8.0,1.0,0,0.45974, could not forgive him
+dialogue,Dialogue,multi_prompt,Bridge,5,8,4,full,0.0,0.0,0.83333,2.55509,-5.88332,-5.88332,8.0,1.0,0,1.71197, would go through motion and
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,5,none,0.0,0.0,0.8125,6.53084,-15.03781,-12.87214,8.0,1.0,0,0.28584, just couldn't forg
+dialogue,Dialogue,multi_prompt,Bridge,5,8,5,full,0.0,0.0,0.83333,11.91179,-27.4279,-27.16161,7.8672,0.9834,0,0.75691, just couldn’t forg
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,6,none,0.0,0.0,0.77083,6.2511,-14.39369,-8.18149,8.0,1.0,0,0.55033, couldn't forgive
+dialogue,Dialogue,multi_prompt,Bridge,5,8,6,full,0.0,0.0,0.82555,5.5044,-12.67436,-12.34351,4.39902,0.54988,0,1.63098, understood that they could not
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,7,none,0.0,0.0,0.83333,5.89664,-13.57753,-10.00686,8.0,1.0,0,0.53151, could not forgive him
+dialogue,Dialogue,multi_prompt,Bridge,5,8,7,full,0.0,0.0,0.79116,5.85575,-13.48337,-13.42157,4.54551,0.56819,0,1.49915, knew that she could not
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,8,none,0.0,0.0,0.83333,5.91891,-13.6288,-13.32148,8.0,1.0,0,0.30308, could not forgive him
+dialogue,Dialogue,multi_prompt,Bridge,5,8,8,full,0.0,0.0,0.66667,6.11004,-14.06889,-14.06889,8.0,1.0,0,0.80069, still craved his love
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,9,none,0.0,0.0,0.79167,5.41399,-12.46616,-6.56323,8.0,1.0,0,0.69633, couldn't forgive
+dialogue,Dialogue,multi_prompt,Bridge,5,8,9,full,0.0,0.0,0.83333,4.70454,-10.8326,-10.74611,5.31141,0.66393,0,1.74213, would not… she would
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,10,none,0.0,0.0,0.77083,6.9269,-15.94979,-13.35406,8.0,1.0,0,0.45828, could not forgive him
+dialogue,Dialogue,multi_prompt,Bridge,5,8,10,full,0.0,0.0,0.83333,2.05856,-4.74001,-4.74001,8.0,1.0,0,1.5049, had decided that Yaw
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,11,none,0.0,0.0,0.79167,6.50986,-14.9895,-13.36316,8.0,1.0,0,0.5428, simply could not forgive
+dialogue,Dialogue,multi_prompt,Bridge,5,8,11,full,0.0,0.0,0.83333,5.45504,-12.5607,-12.5607,8.0,1.0,0,0.81114, simply couldn't.
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,12,none,0.0,0.0,0.8125,6.67926,-15.37957,-13.31508,8.0,1.0,0,0.36183, could not forgive him
+dialogue,Dialogue,multi_prompt,Bridge,5,8,12,full,0.0,0.0,0.83333,5.09289,-11.72682,-10.91154,8.0,1.0,0,1.12777, just came here to say
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,13,none,0.0,0.0,0.77083,6.93465,-15.96762,-12.95065,8.0,1.0,0,0.68125, was determined to find a
+dialogue,Dialogue,multi_prompt,Bridge,5,8,13,full,0.0,0.0,0.83333,5.58203,-12.85309,-12.78147,6.36127,0.79516,0,0.74138, just could not let him
+dialogue,Dialogue,multi_prompt,LocalFilter,5,8,14,none,0.0,0.0,0.77083,7.55827,-17.40355,-13.35088,8.0,1.0,0,0.45781, really couldn't forg
+dialogue,Dialogue,multi_prompt,Bridge,5,8,14,full,0.0,0.0,0.83333,5.43142,-12.5063,-11.83828,5.10932,0.63867,0,1.03814, really had to think about
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,0,none,0.0,0.0,0.75,7.29961,-16.80796,-11.71671,8.0,1.0,0,0.94599," could not forgive him.
+
+Example "
+dialogue,Dialogue,multi_prompt,Bridge,10,8,0,full,0.0,0.0,0.83333,3.74348,-8.61968,-8.14157,8.0,1.0,0,3.93276, finally lost control. She said she wished they both
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,1,none,0.0,0.0,0.72917,7.94353,-18.29065,-13.01386,8.0,1.0,0,1.17261, refused to make any allowances for him.
+dialogue,Dialogue,multi_prompt,Bridge,10,8,1,full,1.0,1.0,1.0,0.58256,-1.34139,-1.34139,8.0,1.0,0,3.82473, finally realized that she ______ and that she
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,2,none,0.0,0.0,0.66667,7.4023,-17.04442,-13.57599,8.0,1.0,0,1.03037," would never forgive him.
+
+I hope"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,2,full,0.0,0.0,0.83333,3.10775,-7.15585,-7.09611,4.022,0.50275,0,2.19286," simply could not forgive things like that, and"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,3,none,0.0,0.0,0.64583,8.95533,-20.6204,-11.54797,8.0,1.0,0,0.79755, simply could not forgive him. It wasn'
+dialogue,Dialogue,multi_prompt,Bridge,10,8,3,full,0.0,0.0,0.33333,9.57349,-22.04377,-22.04377,8.0,1.0,0,2.05041," simply couldn't.
+ She could see the"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,4,none,0.0,0.0,0.70833,8.19898,-18.87884,-12.6205,8.0,1.0,0,0.97023," couldn't forgive him. 
+"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,4,full,0.0,0.0,0.8309,5.27286,-12.14121,-12.08159,4.12381,0.51548,0,2.62368,"—she—could not forgive him.
+"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,5,none,0.0,0.0,0.75,6.84204,-15.75439,-5.82841,8.0,1.0,0,0.79934," could not forgive him.
+ 'She'"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,5,full,0.0,0.0,0.79167,2.41428,-5.55908,-5.12932,8.0,1.0,0,3.1607," could not forgive him.
+ Now, she"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,6,none,0.0,0.0,0.72917,9.07031,-20.88517,-11.09934,8.0,1.0,0,0.93368," could not forgive him. At that moment,"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,6,full,0.0,0.0,0.83333,0.90633,-2.08689,-2.08689,8.0,1.0,0,3.8824, finally realized that they said it together and she simply
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,7,none,0.0,0.0,0.70833,7.33141,-16.8812,-3.65294,8.0,1.0,0,0.86697," could not forgive him. 
+<"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,7,full,0.0,0.0,0.80888,5.68686,-13.09447,-12.70083,6.85347,0.85668,0,2.69342," could find no fault in him, that she had"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,8,none,0.0,0.0,0.6875,8.224,-18.93646,-12.08541,8.0,1.0,0,0.95639," could not forgive him. 
+<"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,8,full,0.0,0.0,0.83333,1.99326,-4.58964,-4.27281,8.0,1.0,0,4.09434," wished he would.
+So, we think,"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,9,none,0.0,0.0,0.79167,6.03176,-13.88863,-5.08792,8.0,1.0,0,0.87902," could not forgive him. 
+
+It"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,9,full,0.0,0.0,0.8125,4.29889,-9.89855,-9.51094,8.0,1.0,0,3.6172, truly believed he did it. That she wanted it
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,10,none,0.0,0.0,0.6875,9.02022,-20.76982,-8.78262,8.0,1.0,0,0.93133," couldn't forgive him. 
+"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,10,full,0.0,0.0,0.83333,3.09423,-7.12474,-7.12474,8.0,1.0,0,3.15119," had realized that she had not, could not,"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,11,none,0.0,0.0,0.66667,7.71776,-17.7708,-10.15825,8.0,1.0,0,1.03444," could not forgive him.
+ ""tell"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,11,full,0.0,0.0,0.83333,3.80032,-8.75056,-7.04352,4.14461,0.51808,0,2.97723," still loved him.
+ But she also understood that"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,12,none,0.125,1.0,0.72917,5.60283,-12.90099,-5.12756,8.0,1.0,0,1.12365, was incapable of forgiving anybody. You
+dialogue,Dialogue,multi_prompt,Bridge,10,8,12,full,0.0,0.0,0.66667,5.96743,-13.74053,-13.13937,8.0,1.0,0,3.46796, had simply said that she possibly did not feel the
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,13,none,0.0,0.0,0.66667,8.10021,-18.65141,-12.97513,8.0,1.0,0,3.44851," didn't feel like forgiving anyone, least"
+dialogue,Dialogue,multi_prompt,Bridge,10,8,13,full,0.0,0.0,0.83333,1.8587,-4.27981,-4.07965,8.0,1.0,0,4.03593," didn't the student, but they, and"
+dialogue,Dialogue,multi_prompt,LocalFilter,10,8,14,none,0.0,0.0,0.6875,7.48923,-17.2446,-12.70985,8.0,1.0,0,1.01006," could not forgive ______.
+  """
+dialogue,Dialogue,multi_prompt,Bridge,10,8,14,full,0.0,0.0,0.83333,4.188,-9.64322,-9.16165,8.0,1.0,0,2.91755," simply could not face seeing him. —
+ "
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,0,none,0.0,0.0,0.625,7.01083,-16.14303,-11.52968,8.0,1.0,0,1.8634," wished they could but those words had a different definition this time: ""but would have never forgiven"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,0,full,0.0,0.0,0.83333,1.97887,-4.55652,-4.55652,8.0,1.0,0,10.2839," wished he could know how he always thought her - she truly appreciated who he was. But, that"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,1,none,0.0,0.0,0.79167,6.26121,-14.41697,-11.18952,8.0,1.0,0,2.05387," still did not forgive him.
+ We could not think of anything to say beyond that and left"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,1,full,0.0,0.0,0.83333,3.21621,-7.4056,-6.60414,8.0,1.0,0,7.6043," still knew she would never forgive him.
+ When love is lost, and all others that could"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,2,none,0.0,0.0,0.64583,6.56425,-15.11474,-11.38296,8.0,1.0,0,1.98547," was no longer able to forgive him. Everytime she looked at his face, the pain came"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,2,full,0.0,0.0,0.77083,5.2288,-12.03975,-9.82713,8.0,1.0,0,8.27663, also knew that there was no way he could change; Jonas knew that Kael he would always
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,3,none,0.0,0.0,0.75,7.54753,-17.37882,-12.13937,8.0,1.0,0,1.8103," figured now was not the time for her to reconcile with Kieran.
+ "";
+}"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,3,full,0.0,0.0,0.83333,5.7705,-13.28707,-12.7173,8.0,1.0,0,7.89537," knew it.
+She knew Hughson’s reputation, and she knew that the world would judge"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,4,none,0.0,0.0,0.6875,6.63859,-15.28591,-6.55109,8.0,1.0,0,1.78071," couldn't forgive him.
+ Do a thematic study, comparatively analyzing which aspects"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,4,full,0.0,0.0,0.83333,3.07078,-7.07072,-6.93339,8.0,1.0,0,7.66572," was not sure he would ever after what, but she knew it just too bad, and she though"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,5,none,0.0,0.0,0.72917,7.0703,-16.27998,-3.55389,8.0,1.0,0,1.66754," could not forgive him anymore.
+ Tears streaming down her face, she answered him simply and"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,5,full,0.0,0.0,0.83333,2.49748,-5.75066,-5.14421,8.0,1.0,0,7.61736," would not mend a heart that last night she found out his love, fate and her own happiness"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,6,none,0.0,0.0,0.75,6.95997,-16.02592,-9.49092,8.0,1.0,0,1.54991, could not forgive him. Day 7-30 (Switchbacks and Strikes
+dialogue,Dialogue,multi_prompt,Bridge,20,8,6,full,0.0,0.0,0.83298,2.21576,-5.10198,-4.94105,5.59096,0.69887,0,8.34064," still believed that Charlie should be able to live and that she understood that something inside him hurt, and"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,7,none,0.0,0.0,0.75,7.11143,-16.37466,-11.94611,8.0,1.0,0,1.62856," could not forgive him.""Let's not look back. What a waste of our youth."
+dialogue,Dialogue,multi_prompt,Bridge,20,8,7,full,0.0,0.0,0.66667,2.46857,-5.6841,-5.6841,8.0,1.0,0,6.80718," still couldn't stand by and watch someone she loved hurt. This very moment, she realized,"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,8,none,0.0,0.0,0.77083,8.7963,-20.25424,-9.68553,8.0,1.0,0,1.36805," could not forgive him.
+
+Closing Dialogue:
+Terrence: "
+dialogue,Dialogue,multi_prompt,Bridge,20,8,8,full,0.0,0.0,0.79167,4.45029,-10.24718,-9.94309,8.0,1.0,0,6.34193," could not forgive him. She saying that she husband and his parents' sake, she had mentioned"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,9,none,0.0,0.0,0.72917,7.16106,-16.48895,-9.75125,8.0,1.0,0,1.72846," was tired of him.
+ He responded by refusing to forgive her, and before she"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,9,full,0.0,0.0,0.75963,6.03327,-13.89211,-13.38036,4.71286,0.58911,0,8.92324," really would.
+ 
+ Her friends and family supported her and they they all agreed that Laura had"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,10,none,0.0,0.0,0.66667,7.59315,-17.48386,-10.12863,8.0,1.0,0,1.56327," could not forgive him. 
+<|user|>
+Can you suggest a prompt"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,10,full,0.0,0.0,0.83333,2.77822,-6.39709,-6.23959,8.0,1.0,0,7.65452, just could not bring herself to have any feelings for someone who had so hurt her. This Lauren
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,11,none,0.0,0.0,0.75,8.5384,-19.66038,-13.82314,8.0,1.0,0,1.82847, would never forgive him of his transgressions. -- He was surprised at the tension in
+dialogue,Dialogue,multi_prompt,Bridge,20,8,11,full,0.0,0.0,0.83333,4.8573,-11.18434,-10.51028,8.0,1.0,0,7.52316," could not regret or forget, she was merely tired and resolved, and she simply said she always would"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,12,none,0.0,0.0,0.66667,7.0856,-16.31521,-12.71815,8.0,1.0,0,1.84512," could not forgive him any more. 
+<|user|>
+Can you remove"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,12,full,0.0,0.0,0.83333,1.21507,-2.7978,-2.7978,8.0,1.0,0,7.21811," knew she could no longer trust him, and she said she had to leave, that now, she"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,13,none,0.0,0.0,0.66667,8.87763,-20.44151,-9.74339,8.0,1.0,0,1.75359, absolutely could not forgive him. (she may pull a card or initiate a code by hitting
+dialogue,Dialogue,multi_prompt,Bridge,20,8,13,full,0.0,0.0,0.83333,2.7141,-6.24944,-6.24944,8.0,1.0,0,5.99957,"    couldn't forgive him. As she spoke these words, I could see    how she"
+dialogue,Dialogue,multi_prompt,LocalFilter,20,8,14,none,0.0,0.0,0.66667,7.27362,-16.74813,-12.17587,8.0,1.0,0,1.686," could not forgive him. And then,
+ No such passage here. The passage you mention is"
+dialogue,Dialogue,multi_prompt,Bridge,20,8,14,full,0.0,0.0,0.66667,1.86747,-4.30002,-4.30002,8.0,1.0,0,8.15575," would not have him, and that she was leaving.
+ She said, ""I leaving because I"
+instructional,Instructional,multi_prompt,LocalFilter,5,8,0,none,0.0,0.0,0.5,10.08043,-23.21104,-14.45503,8.0,1.0,0,0.2778, add the wet ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,0,full,0.0,0.0,0.66586,4.92241,-11.33428,-11.31623,6.05905,0.75738,0,0.93662, add the yeast and
+instructional,Instructional,multi_prompt,LocalFilter,5,8,1,none,0.0,0.0,0.47917,10.57645,-24.35318,-19.58683,8.0,1.0,0,0.55383, mix the wet ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,1,full,0.0,0.0,0.5625,7.85923,-18.09654,-16.94807,8.0,1.0,0,1.88011, sift in the hum
+instructional,Instructional,multi_prompt,LocalFilter,5,8,2,none,0.0,0.0,0.52083,9.41617,-21.68152,-9.32266,8.0,1.0,0,0.36368, mix in the wet ing
+instructional,Instructional,multi_prompt,Bridge,5,8,2,full,0.0,0.0,0.66667,4.06898,-9.36918,-9.36918,8.0,1.0,0,1.14135," stir in the wet,"
+instructional,Instructional,multi_prompt,LocalFilter,5,8,3,none,0.0,0.0,0.625,9.7387,-22.42418,-12.68919,8.0,1.0,0,0.46103, add the wet ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,3,full,0.0,0.0,0.625,4.96774,-11.43865,-11.12458,8.0,1.0,0,1.71792," mix well, then proceed"
+instructional,Instructional,multi_prompt,LocalFilter,5,8,4,none,0.0,0.0,0.54167,9.53994,-21.96652,-10.02631,8.0,1.0,0,0.45102, add the remaining ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,4,full,0.0,0.0,0.55469,4.53054,-10.43196,-9.6817,4.25513,0.53189,0,1.79117, to them the eagerly
+instructional,Instructional,multi_prompt,LocalFilter,5,8,5,none,0.0,0.0,0.5625,8.00102,-18.42302,-9.64922,8.0,1.0,0,0.62209, add the wet ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,5,full,0.0,0.0,0.66667,6.23997,-14.36806,-13.91116,8.0,1.0,0,1.6657," set aside.
+ Put"
+instructional,Instructional,multi_prompt,LocalFilter,5,8,6,none,0.0,0.0,0.47917,9.3784,-21.59457,-17.30183,8.0,1.0,0,0.71627, pour the milk into a
+instructional,Instructional,multi_prompt,Bridge,5,8,6,full,0.0,0.0,0.62546,4.08068,-9.39612,-8.91442,5.07848,0.63481,0,1.58567, prepare for the measurements.
+instructional,Instructional,multi_prompt,LocalFilter,5,8,7,none,0.0,0.0,0.54167,9.02089,-20.77136,-12.19271,8.0,1.0,0,0.68949, add the vegetable bro
+instructional,Instructional,multi_prompt,Bridge,5,8,7,full,0.0,0.0,0.75002,5.32178,-12.25386,-12.10652,5.00104,0.62513,0,1.82712, add milk and vegAN
+instructional,Instructional,multi_prompt,LocalFilter,5,8,8,none,0.0,0.0,0.54167,10.11703,-23.29533,-11.56366,8.0,1.0,0,0.54952, using a pastry cut
+instructional,Instructional,multi_prompt,Bridge,5,8,8,full,0.0,0.0,0.52083,8.72674,-20.09407,-19.9206,8.0,1.0,0,1.52698, chop the butter
+instructional,Instructional,multi_prompt,LocalFilter,5,8,9,none,0.0,0.0,0.5625,9.27299,-21.35185,-9.29911,8.0,1.0,0,0.4921, add the chocolate
+instructional,Instructional,multi_prompt,Bridge,5,8,9,full,0.0,0.0,0.52083,6.06597,-13.96742,-13.73804,8.0,1.0,0,1.30761, add flax and eggs
+instructional,Instructional,multi_prompt,LocalFilter,5,8,10,none,0.0,0.0,0.54167,9.26285,-21.32849,-14.15058,8.0,1.0,0,0.58314, add the liquid ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,10,full,0.0,0.0,0.5,8.21306,-18.91127,-18.91127,8.0,1.0,0,1.57541, quickly mix the liquid (
+instructional,Instructional,multi_prompt,LocalFilter,5,8,11,none,0.0,0.0,0.52083,10.51076,-24.20192,-17.49376,8.0,1.0,0,0.61323, add the wet ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,11,full,0.0,0.0,0.79167,4.89848,-11.27917,-10.22331,8.0,1.0,0,1.59773, add the wet ones to
+instructional,Instructional,multi_prompt,LocalFilter,5,8,12,none,0.0,0.0,0.54167,9.31064,-21.43855,-9.36031,8.0,1.0,0,0.61744," in the mixer,"
+instructional,Instructional,multi_prompt,Bridge,5,8,12,full,0.0,0.0,0.83305,4.08314,-9.40177,-9.29017,4.89912,0.61239,0,1.90427," in the mixer,"
+instructional,Instructional,multi_prompt,LocalFilter,5,8,13,none,0.0,0.0,0.47917,8.86596,-20.41462,-12.95424,8.0,1.0,0,0.61647, add the wet ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,13,full,0.0,0.0,0.66667,3.83729,-8.8357,-8.76676,8.0,1.0,0,1.77812, add milk and waterInner
+instructional,Instructional,multi_prompt,LocalFilter,5,8,14,none,0.0,0.0,0.5,8.99442,-20.71042,-12.24442,8.0,1.0,0,0.58503, add the wet ingred
+instructional,Instructional,multi_prompt,Bridge,5,8,14,full,0.0,0.0,0.55003,5.59189,-12.87581,-12.35739,5.67705,0.70963,0,1.59087, add the liquid and the
+instructional,Instructional,multi_prompt,LocalFilter,10,8,0,none,0.0,0.0,0.625,6.95673,-16.01846,-10.66051,8.0,1.0,0,1.04521, microwave the butter and chocolate
+instructional,Instructional,multi_prompt,Bridge,10,8,0,full,0.0,0.0,0.58328,5.12048,-11.79033,-10.97711,4.8561,0.60701,0,3.9131, add water. Prepare the batter and use
+instructional,Instructional,multi_prompt,LocalFilter,10,8,1,none,0.0,0.0,0.58333,6.10493,-14.05711,-4.67652,8.0,1.0,0,1.0494," sift with a metal spoon.
+ And"
+instructional,Instructional,multi_prompt,Bridge,10,8,1,full,0.0,0.0,0.66667,6.49649,-14.95872,-14.95872,8.0,1.0,0,2.98799," sift your all purpose flour, almond"
+instructional,Instructional,multi_prompt,LocalFilter,10,8,2,none,0.0,0.0,0.5625,7.20371,-16.58714,-15.19259,8.0,1.0,0,1.068, pour in the dry ingredients. Add the
+instructional,Instructional,multi_prompt,Bridge,10,8,2,full,0.0,0.0,0.5,5.18518,-11.93931,-11.93931,8.0,1.0,0,3.86034," the wet mix. Lastly, mix in the"
+instructional,Instructional,multi_prompt,LocalFilter,10,8,3,none,0.0,0.0,0.625,7.66917,-17.65892,-8.42749,8.0,1.0,0,1.01999, add the melted butter. All you
+instructional,Instructional,multi_prompt,Bridge,10,8,3,full,0.0,0.0,0.79095,3.25333,-7.49108,-6.99456,4.13439,0.5168,0,4.23291," thoroughly mix in the eggs and sugar:
+ "
+instructional,Instructional,multi_prompt,LocalFilter,10,8,4,none,0.0,0.0,0.58333,8.01556,-18.45651,-9.29522,8.0,1.0,0,1.13239, mix the wet in a separate bowl.
+instructional,Instructional,multi_prompt,Bridge,10,8,4,full,0.0,0.0,0.54406,3.85763,-8.88251,-8.44043,6.12915,0.76614,0,3.97045," set them to side, prepared now to make the"
+instructional,Instructional,multi_prompt,LocalFilter,10,8,5,none,0.0,0.0,0.5,7.96082,-18.33047,-11.05551,8.0,1.0,0,1.18086, mix all but the avocado in a separate
+instructional,Instructional,multi_prompt,Bridge,10,8,5,full,0.0,0.0,0.83333,4.04252,-9.30825,-9.30825,8.0,1.0,0,4.03601, using an electric mixer proceeds as shown.
+instructional,Instructional,multi_prompt,LocalFilter,10,8,6,none,0.0,0.0,0.60417,6.65167,-15.31604,-9.90274,8.0,1.0,0,0.98042, add the wet ingredients. Stir to
+instructional,Instructional,multi_prompt,Bridge,10,8,6,full,0.0,0.0,0.66667,3.59952,-8.28819,-8.28819,8.0,1.0,0,3.28566," mix well.
+ Then add in the best,"
+instructional,Instructional,multi_prompt,LocalFilter,10,8,7,none,0.0,0.0,0.5,8.3232,-19.16488,-10.12024,8.0,1.0,0,0.99233, add moist ingredient and stir 3
+instructional,Instructional,multi_prompt,Bridge,10,8,7,full,0.0,0.0,0.66667,4.0554,-9.33791,-9.08623,8.0,1.0,0,3.94202," shine for a minute. Then, implement the"
+instructional,Instructional,multi_prompt,LocalFilter,10,8,8,none,0.0,0.0,0.70833,6.48528,-14.9329,-10.53636,8.0,1.0,0,1.06669, add warmed milk and cold water--mix well
+instructional,Instructional,multi_prompt,Bridge,10,8,8,full,0.0,0.0,0.83333,2.03113,-4.67685,-4.34121,8.0,1.0,0,4.58091, oven and Earthly: “necessary.
+instructional,Instructional,multi_prompt,LocalFilter,10,8,9,none,0.0,0.0,0.52083,8.22199,-18.93183,-12.35159,8.0,1.0,0,1.05394, make up the liquid mixture. Put the wet in
+instructional,Instructional,multi_prompt,Bridge,10,8,9,full,0.0,0.0,0.66613,4.03618,-9.29364,-9.01039,4.50668,0.56333,0,3.67339, add the wet mixture; either since you see the
+instructional,Instructional,multi_prompt,LocalFilter,10,8,10,none,0.0,0.0,0.60417,6.49805,-14.96231,-11.30873,8.0,1.0,0,1.01797, dress the aart baking tray (if
+instructional,Instructional,multi_prompt,Bridge,10,8,10,full,0.0,0.0,0.68308,4.67589,-10.76664,-10.18341,4.40012,0.55001,0,4.50529, dresser well the mild loads and then cover
+instructional,Instructional,multi_prompt,LocalFilter,10,8,11,none,0.0,0.0,0.54167,6.82687,-15.71945,-9.86098,8.0,1.0,0,1.05051," add the oil, stir, and stir with a"
+instructional,Instructional,multi_prompt,Bridge,10,8,11,full,0.0,0.0,0.66667,3.10537,-7.15039,-7.15015,6.00031,0.75004,0,3.58613," add the wet and instructions, and only cake"
+instructional,Instructional,multi_prompt,LocalFilter,10,8,12,none,0.0,0.0,0.52083,7.15732,-16.48035,-6.55712,8.0,1.0,0,1.02788, make a well in the center (you should be
+instructional,Instructional,multi_prompt,Bridge,10,8,12,full,0.0,0.0,0.8125,4.55744,-10.49388,-9.22767,8.0,1.0,0,3.89591," make the master batter.
+ Let the mixture sitting"
+instructional,Instructional,multi_prompt,LocalFilter,10,8,13,none,0.0,0.0,0.75,7.4941,-17.2558,-10.76791,8.0,1.0,0,0.96354, mix well with the wet ingredients. Me
+instructional,Instructional,multi_prompt,Bridge,10,8,13,full,0.0,0.0,0.66667,3.87163,-8.91476,-8.63734,8.0,1.0,0,3.59962," mix well, until the mix is smooth, and"
+instructional,Instructional,multi_prompt,LocalFilter,10,8,14,none,0.0,0.0,0.5625,6.7956,-15.64745,-11.91772,8.0,1.0,0,1.00193, add the wet ingredients (the pan and
+instructional,Instructional,multi_prompt,Bridge,10,8,14,full,0.0,0.0,0.83333,4.02736,-9.27334,-8.63767,8.0,1.0,0,4.75934," attention…!
+ CBBBBCC CC"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,0,none,0.0,0.0,0.5625,6.90476,-15.8988,-12.61079,8.0,1.0,0,1.95, slowly stir in the melted butter and milk until fully combined. Pour into a baking
+instructional,Instructional,multi_prompt,Bridge,20,8,0,full,0.0,0.0,0.83333,2.97309,-6.84579,-6.31362,8.0,1.0,0,11.37705," create the liquid-rich mass. After mixing, perfectly it. Then, it should read the word"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,1,none,0.0,0.0,0.60417,6.16243,-14.18951,-10.1919,8.0,1.0,0,1.93523," combine the lemon juice, buttermilk, and butter. Set aside. Place"
+instructional,Instructional,multi_prompt,Bridge,20,8,1,full,0.0,0.0,0.83333,3.11833,-7.18022,-6.52179,8.0,1.0,0,10.34684," set aside for cookie dough.
+ Once done, simply add imoji.
+ Once set"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,2,none,0.0,0.0,0.70833,5.48505,-12.62979,-9.80912,8.0,1.0,0,1.89326," add the wet ingredients. Additionally, you need to ensure that the oven is reachably"
+instructional,Instructional,multi_prompt,Bridge,20,8,2,full,0.0,0.0,0.60417,4.44749,-10.24073,-9.24874,8.0,1.0,0,10.01236,", mix until combined. Mix slowly and thoroughly, the and the wet mix, and then address the"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,3,none,0.0,0.0,0.5625,8.14523,-18.75509,-15.65539,8.0,1.0,0,1.77296, add the wet ingredients. Beat or whisk together the wet ingredients and ladle
+instructional,Instructional,multi_prompt,Bridge,20,8,3,full,0.0,0.0,0.6875,4.05318,-9.33279,-9.09347,8.0,1.0,0,9.24023," combine the wet combination and thusly, then proceed to read the poem:
+How to make the"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,4,none,0.0,0.0,0.58333,6.48972,-14.94313,-7.385,8.0,1.0,0,1.78335," add eggs and cream cheese.
+ If you use cream cheese as your guilt"
+instructional,Instructional,multi_prompt,Bridge,20,8,4,full,0.0,0.0,0.72917,2.80544,-6.45976,-5.77574,8.0,1.0,0,9.38125," mix together also salt and oil, then add the water,gives and the it, can ya"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,5,none,0.0,0.0,0.66667,6.35248,-14.62713,-11.0699,8.0,1.0,0,1.82909," mix in the wet, along with the vegan butter. Sprinkle with salt, mix"
+instructional,Instructional,multi_prompt,Bridge,20,8,5,full,0.0,0.0,0.8125,3.85305,-8.87198,-8.47751,8.0,1.0,0,8.6577," mix in the tins.
+ Mix well, then drop into the holes of the tin, which"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,6,none,0.0,0.0,0.60417,6.45745,-14.86884,-7.00883,8.0,1.0,0,1.8678," add the wet ingredients and mix well.
+ Pour the mixture into a (35cm"
+instructional,Instructional,multi_prompt,Bridge,20,8,6,full,0.0,0.0,0.72917,4.07837,-9.3908,-7.72942,8.0,1.0,0,9.94727, moistening agent while you are blinded. Pomaceau should cool before checking. The list
+instructional,Instructional,multi_prompt,LocalFilter,20,8,7,none,0.0,0.0,0.5625,6.86836,-15.81499,-10.47713,8.0,1.0,0,1.8151," add the wet spet. Beat the seasonings and eggs, and then mix it in. Add"
+instructional,Instructional,multi_prompt,Bridge,20,8,7,full,0.0,0.0,0.52083,3.05432,-7.03283,-6.64905,8.0,1.0,0,8.94476," softly mix and and then measure out the sugar and ""choose.""
+ Now we need to quick"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,8,none,0.0,0.0,0.58333,7.77608,-17.90508,-8.41215,8.0,1.0,0,1.77346," add vegetables, eggs, and a small amount of milk if needed.
+ Pour the wet mixture"
+instructional,Instructional,multi_prompt,Bridge,20,8,8,full,0.0,0.0,0.83333,2.57571,-5.93078,-5.93078,8.0,1.0,0,9.79617," beat eggs.
+ But that was a really long paragraph!
+ How about the following?
+ But"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,9,none,0.0,0.0,0.60417,6.04359,-13.91589,-5.80387,8.0,1.0,0,1.80211, add the wet ingredients. Stir and cover with plastic wrap. Refrigerate
+instructional,Instructional,multi_prompt,Bridge,20,8,9,full,0.0,0.0,0.64583,4.13106,-9.51211,-9.13784,8.0,1.0,0,8.97537," mix well.
+ ""The boundary line between hearing and hearing aid may,"" and some more.
+"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,10,none,0.0,0.0,0.625,6.76207,-15.57024,-9.76163,8.0,1.0,0,1.67637," mix in the wet ingredients.
+ Once the temperature reaches 325 degrees, combine"
+instructional,Instructional,multi_prompt,Bridge,20,8,10,full,0.0,0.0,0.83333,5.43224,-12.50819,-11.47981,8.0,1.0,0,8.26565," mix in the butter.
+
+3. Add the eggs and oil, and mix well."
+instructional,Instructional,multi_prompt,LocalFilter,20,8,11,none,0.0,0.0,0.58333,7.1845,-16.54292,-8.8861,8.0,1.0,0,1.76871, stir in the wet ingredients. Bake the bread for the specified amount of time.
+instructional,Instructional,multi_prompt,Bridge,20,8,11,full,0.0,0.0,0.83333,3.51364,-8.09046,-8.09046,8.0,1.0,0,10.22486," mash up the apple and spread out.
+ You should try to
+- have a soft apple"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,12,none,0.0,0.0,0.66667,6.38321,-14.69788,-10.63118,8.0,1.0,0,1.80376," add: ""butter, milk, eggs, and chocolate chips.""
+ Nothing further"
+instructional,Instructional,multi_prompt,Bridge,20,8,12,full,0.0,0.0,0.64583,3.48535,-8.02533,-7.00925,8.0,1.0,0,8.65831," add: ""... and do this;"" and then add: ""... and these:"" and then... ""; and"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,13,none,0.125,1.0,0.5625,7.12669,-16.40981,-3.20257,8.0,1.0,0,1.79196," crack in protein powder.
+ Place non-stick baking sheets into the oven and"
+instructional,Instructional,multi_prompt,Bridge,20,8,13,full,0.44554,1.0,0.90411,2.04609,-4.7113,-4.53681,5.14037,0.64255,0,10.13696," the milk.
+ Finally - now it is ready - all to get pretty.
+ And then -"
+instructional,Instructional,multi_prompt,LocalFilter,20,8,14,none,0.125,1.0,0.70833,4.47859,-10.31233,-1.5501,8.0,1.0,0,1.66049," add the wet ingredients such as flour, water, oil, and eggs. Mix well"
+instructional,Instructional,multi_prompt,Bridge,20,8,14,full,0.0,0.0,0.83333,2.46704,-5.68056,-5.15383,8.0,1.0,0,9.19136," press/mix well.
+ First, brush the silent garden leaf and white wall. Later,"

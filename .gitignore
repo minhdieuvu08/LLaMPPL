@@ -1,5 +1,17 @@
 _skbuild/
 models/
+# Virtualenvs: llamppl_env runs the ggml benchmarks, oracle_env runs the
+# PyTorch/MPS exact oracle. Kept separate so torch cannot perturb the
+# environment the published benchmark numbers were produced in.
+llamppl_env/
+oracle_env/
+# Oracle leaf dumps: one row per enumerated sequence, so a B=16 T=6 run is
+# ~180 MB and the set totals ~583 MB. Regenerable from exact_oracle_mps.py, and
+# these particular runs are superseded -- their KLs measured top-B truncation
+# bias, not constraint bias. The scalar summaries in results_json/ (20 KB) are
+# the artifacts worth keeping.
+experiments/results_npz/
+experiments/*.npz
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -28,3 +40,4 @@ MANIFEST
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
+.DS_Store
