@@ -58,7 +58,7 @@ from exact_oracle_mps import analyse_marginalized, advance_tail  # noqa: E402
 import llamppl as llp  # noqa: E402
 from llamppl import llama_cpp  # noqa: E402
 
-DEFAULT_MODEL = str(Path.home() / "Projects/llamppl/models/tinyllama-1.1b-chat-q4_0.bin")
+DEFAULT_MODEL = str(Path(__file__).resolve().parent.parent / "models" / "tinyllama-1.1b-chat-q4_0.bin")
 
 
 def log_softmax(x: np.ndarray) -> np.ndarray:
